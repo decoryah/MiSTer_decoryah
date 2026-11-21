@@ -2,7 +2,7 @@
  "db_id": "decoryah/MiSTer_decoryah",
  "db_url": "https://raw.githubusercontent.com/decoryah/MiSTer_decoryah/db/db.json.zip",
  "v": 1,
- "timestamp": 1795121448,
+ "timestamp": 1795289635,
  "files": {
   "_Arcade/_Decoryah/_Aquarium/Aquarium (US).mra": {
    "hash": "8ee3816c34f64dde08e19791f3962721",
@@ -500,34 +500,34 @@
    "url": "https://raw.githubusercontent.com/decoryah/Arcade-JackieChan_MiSTer/1ab56bd629b301ddf447f35b8616d0831feb9d97/mra/_alternatives/_Jackie%20Chan%20-%20The%20Kung-Fu%20Master/Jackie%20Chan%20-%20The%20Kung-Fu%20Master%20%28rev%203%29.mra"
   },
   "_Arcade/_Decoryah/_KonamiM2/Battle Tryst (ver JAC).mra": {
-   "hash": "6eb5b32d2ebcb5b2fe5ea25fc436f15a",
-   "size": 2288,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/4e4c7d3b9f9d4cc769914c1d31859706b3204104/mra/Battle%20Tryst%20%28ver%20JAC%29.mra"
+   "hash": "15a8788e1a14d1f76def9bc5e657ab2d",
+   "size": 2281,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/5e9834349f2d6e8fdfdaced63d26b60b5c6f3fea/mra/Battle%20Tryst%20%28ver%20JAC%29.mra"
   },
   "_Arcade/_Decoryah/_KonamiM2/Evil Night (ver UBA).mra": {
-   "hash": "e2a93a5a60e363580b47e6f75619325c",
-   "size": 2343,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/4e4c7d3b9f9d4cc769914c1d31859706b3204104/mra/Evil%20Night%20%28ver%20UBA%29.mra"
+   "hash": "a0622011d801933982282fac85d51f27",
+   "size": 2336,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/5e9834349f2d6e8fdfdaced63d26b60b5c6f3fea/mra/Evil%20Night%20%28ver%20UBA%29.mra"
   },
   "_Arcade/_Decoryah/_KonamiM2/Heat of Eleven '98 (ver EAA).mra": {
-   "hash": "5620477917dfc06daf5df9e24b09ab71",
-   "size": 2141,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/4e4c7d3b9f9d4cc769914c1d31859706b3204104/mra/Heat%20of%20Eleven%20%2798%20%28ver%20EAA%29.mra"
+   "hash": "3cedc8ad216e2ce2f4b33b4ea28bd17b",
+   "size": 2134,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/5e9834349f2d6e8fdfdaced63d26b60b5c6f3fea/mra/Heat%20of%20Eleven%20%2798%20%28ver%20EAA%29.mra"
   },
   "_Arcade/_Decoryah/_KonamiM2/Hell Night (ver EAA).mra": {
-   "hash": "4bba4a7a885ec8d03ebf8917add0d556",
-   "size": 3070,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/4e4c7d3b9f9d4cc769914c1d31859706b3204104/mra/Hell%20Night%20%28ver%20EAA%29.mra"
+   "hash": "48f1b5eb9d2df2a8866e1bf888086c71",
+   "size": 3063,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/5e9834349f2d6e8fdfdaced63d26b60b5c6f3fea/mra/Hell%20Night%20%28ver%20EAA%29.mra"
   },
   "_Arcade/_Decoryah/_KonamiM2/Tobe! Polystars (ver JAA).mra": {
-   "hash": "75e0f5d95b53f06825683666be9d680c",
-   "size": 2241,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/4e4c7d3b9f9d4cc769914c1d31859706b3204104/mra/Tobe%21%20Polystars%20%28ver%20JAA%29.mra"
+   "hash": "ebdbddb6c37ba274325810c674dcdbe4",
+   "size": 2234,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/5e9834349f2d6e8fdfdaced63d26b60b5c6f3fea/mra/Tobe%21%20Polystars%20%28ver%20JAA%29.mra"
   },
   "_Arcade/_Decoryah/_KonamiM2/Total Vice (ver EBA).mra": {
-   "hash": "63ea462fbbc0caf32ed8a0b335ac0603",
-   "size": 2737,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/4e4c7d3b9f9d4cc769914c1d31859706b3204104/mra/Total%20Vice%20%28ver%20EBA%29.mra"
+   "hash": "945a1cb24d755152975247de4edfce79",
+   "size": 2730,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/5e9834349f2d6e8fdfdaced63d26b60b5c6f3fea/mra/Total%20Vice%20%28ver%20EBA%29.mra"
   },
   "_Arcade/_Decoryah/_LethalCrashRace/Lethal Crash Race (set 1).mra": {
    "hash": "70cc14f55f58c898bb947f60e46803bd",
@@ -887,12 +887,12 @@
   "_Arcade/_Decoryah/_Polygonet/Poly-Net Warriors (ver JAA).mra": {
    "hash": "1834d0040bda1fdf76b6192920309c65",
    "size": 1619,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Polygonet_MiSTer/dfb7e3eeb553b8fd16984ed330fffbca9f041b54/mra/Poly-Net%20Warriors%20%28ver%20JAA%29.mra"
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Polygonet_MiSTer/e2389cfa41c3eb23be3d627025584a4e09a315a9/mra/Poly-Net%20Warriors%20%28ver%20JAA%29.mra"
   },
   "_Arcade/_Decoryah/_Polygonet/Polygonet Commanders (ver UAA).mra": {
    "hash": "a6f2eb5cea48134f1ae8f702f6a43008",
    "size": 2197,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Polygonet_MiSTer/dfb7e3eeb553b8fd16984ed330fffbca9f041b54/mra/Polygonet%20Commanders%20%28ver%20UAA%29.mra"
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Polygonet_MiSTer/e2389cfa41c3eb23be3d627025584a4e09a315a9/mra/Polygonet%20Commanders%20%28ver%20UAA%29.mra"
   },
   "_Arcade/_Decoryah/_Rabbit/Rabbit (Asia 3-6).mra": {
    "hash": "a160b223e792ae5145bb54124fbf8c98",
@@ -1272,27 +1272,27 @@
   "_Arcade/_Decoryah/_TecmoSystem/Deroon DeroDero (earlier, set 1).mra": {
    "hash": "771522e86107bcf9d77d1268ddac2425",
    "size": 2720,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-TecmoSystem_MiSTer/9002e25e8345e0f9296fdc970171298d5861c487/mra/Deroon%20DeroDero%20%28earlier%2C%20set%201%29.mra"
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-TecmoSystem_MiSTer/df40939251042575c7b511fdfbd1a61802020d14/mra/Deroon%20DeroDero%20%28earlier%2C%20set%201%29.mra"
   },
   "_Arcade/_Decoryah/_TecmoSystem/Toukidenshou - Angel Eyes (VER. 960614).mra": {
    "hash": "0f63ecb7f09edb19c208c43f24aaa563",
    "size": 3451,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-TecmoSystem_MiSTer/9002e25e8345e0f9296fdc970171298d5861c487/mra/Toukidenshou%20-%20Angel%20Eyes%20%28VER.%20960614%29.mra"
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-TecmoSystem_MiSTer/df40939251042575c7b511fdfbd1a61802020d14/mra/Toukidenshou%20-%20Angel%20Eyes%20%28VER.%20960614%29.mra"
   },
   "_Arcade/_Decoryah/_TecmoSystem/_alternatives/_Deroon DeroDero (earlier, set 1)/Deroon DeroDero (earlier, set 2).mra": {
    "hash": "acc09f544b0c87af15293491f640afcc",
    "size": 2731,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-TecmoSystem_MiSTer/9002e25e8345e0f9296fdc970171298d5861c487/mra/_alternatives/_Deroon%20DeroDero%20%28earlier%2C%20set%201%29/Deroon%20DeroDero%20%28earlier%2C%20set%202%29.mra"
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-TecmoSystem_MiSTer/df40939251042575c7b511fdfbd1a61802020d14/mra/_alternatives/_Deroon%20DeroDero%20%28earlier%2C%20set%201%29/Deroon%20DeroDero%20%28earlier%2C%20set%202%29.mra"
   },
   "_Arcade/_Decoryah/_TecmoSystem/_alternatives/_Deroon DeroDero (earlier, set 1)/Deroon DeroDero - Tecmo Stackers.mra": {
    "hash": "a4c620e8f6b17a6bf83a080363af7c6d",
    "size": 2739,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-TecmoSystem_MiSTer/9002e25e8345e0f9296fdc970171298d5861c487/mra/_alternatives/_Deroon%20DeroDero%20%28earlier%2C%20set%201%29/Deroon%20DeroDero%20-%20Tecmo%20Stackers.mra"
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-TecmoSystem_MiSTer/df40939251042575c7b511fdfbd1a61802020d14/mra/_alternatives/_Deroon%20DeroDero%20%28earlier%2C%20set%201%29/Deroon%20DeroDero%20-%20Tecmo%20Stackers.mra"
   },
   "_Arcade/_Decoryah/_TecmoSystem/_alternatives/_Toukidenshou - Angel Eyes (VER. 960614)/Toukidenshou - Angel Eyes (VER. 960427).mra": {
    "hash": "a444abc9eff30fd1867b48f4d4259963",
    "size": 3462,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-TecmoSystem_MiSTer/9002e25e8345e0f9296fdc970171298d5861c487/mra/_alternatives/_Toukidenshou%20-%20Angel%20Eyes%20%28VER.%20960614%29/Toukidenshou%20-%20Angel%20Eyes%20%28VER.%20960427%29.mra"
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-TecmoSystem_MiSTer/df40939251042575c7b511fdfbd1a61802020d14/mra/_alternatives/_Toukidenshou%20-%20Angel%20Eyes%20%28VER.%20960614%29/Toukidenshou%20-%20Angel%20Eyes%20%28VER.%20960427%29.mra"
   },
   "_Arcade/_Decoryah/_ViolentStorm/Violent Storm (Asia ver AAB).mra": {
    "hash": "17866ac3a553510ab71a34f0f9013eed",
@@ -1329,35 +1329,35 @@
    "size": 3699,
    "url": "https://raw.githubusercontent.com/decoryah/Arcade-ViolentStorm_MiSTer/4925a7a3e63881c70e916bbb9fbed6629b0ffeac/mra/Violent%20Storm%20%28World%20ver%20EAC%29.mra"
   },
-  "_Arcade/cores/KonamiM2Heat_20261119.rbf": {
-   "hash": "d197d4f9965be45e5a936c882da94f21",
-   "size": 4379004,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/4e4c7d3b9f9d4cc769914c1d31859706b3204104/releases/KonamiM2Heat_20261119.rbf"
+  "_Arcade/cores/KonamiM2Heat_20261121.rbf": {
+   "hash": "1c985e8bebe48884d98e388b273d08b0",
+   "size": 4377568,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/5e9834349f2d6e8fdfdaced63d26b60b5c6f3fea/releases/KonamiM2Heat_20261121.rbf"
   },
-  "_Arcade/cores/KonamiM2HellNight_20261119.rbf": {
-   "hash": "5aee7777eb00ef72e74cbae770d212bc",
-   "size": 4540684,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/4e4c7d3b9f9d4cc769914c1d31859706b3204104/releases/KonamiM2HellNight_20261119.rbf"
+  "_Arcade/cores/KonamiM2HellNight_20261121.rbf": {
+   "hash": "da4edc457c129e2f26108b4b8c2ab95a",
+   "size": 4517760,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/5e9834349f2d6e8fdfdaced63d26b60b5c6f3fea/releases/KonamiM2HellNight_20261121.rbf"
   },
-  "_Arcade/cores/KonamiM2Tryst_20261119.rbf": {
-   "hash": "2015197910b6d83f92e6477b859fd918",
-   "size": 4492420,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/4e4c7d3b9f9d4cc769914c1d31859706b3204104/releases/KonamiM2Tryst_20261119.rbf"
+  "_Arcade/cores/KonamiM2Tryst_20261121.rbf": {
+   "hash": "bab2c8bb4696b818fbc4d63487476472",
+   "size": 4492044,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/5e9834349f2d6e8fdfdaced63d26b60b5c6f3fea/releases/KonamiM2Tryst_20261121.rbf"
   },
-  "_Arcade/cores/KonamiM2_20261119.rbf": {
-   "hash": "6cd8aa4c9399f160b08ba17a5c14da3c",
-   "size": 4520904,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/4e4c7d3b9f9d4cc769914c1d31859706b3204104/releases/KonamiM2_20261119.rbf"
+  "_Arcade/cores/KonamiM2_20261121.rbf": {
+   "hash": "bba577ab518fc24a97a68e7ec9c3b7a1",
+   "size": 4515764,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/5e9834349f2d6e8fdfdaced63d26b60b5c6f3fea/releases/KonamiM2_20261121.rbf"
   },
   "_Arcade/cores/PGM2_20261017e.rbf": {
    "hash": "9113c0882f0ceb9b8578c76c81c3077f",
    "size": 4290356,
    "url": "https://raw.githubusercontent.com/decoryah/Arcade-IGSPGM2_MiSTer/3054975c0345aa65ac24f8b2ee4b0116702cf857/releases/_Arcade/cores/PGM2_20261017e.rbf"
   },
-  "_Arcade/cores/Polygonet_20261118b.rbf": {
-   "hash": "6a2840f0910905f70fe976bafcf555fa",
-   "size": 4029704,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Polygonet_MiSTer/dfb7e3eeb553b8fd16984ed330fffbca9f041b54/releases/Polygonet_20261118b.rbf"
+  "_Arcade/cores/Polygonet_20261121d.rbf": {
+   "hash": "80bc8ea48eb2412782b55f8375f1b04e",
+   "size": 4023576,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Polygonet_MiSTer/e2389cfa41c3eb23be3d627025584a4e09a315a9/releases/Polygonet_20261121d.rbf"
   },
   "_Arcade/cores/aquarium_20261025c.rbf": {
    "hash": "fc0af70c7df0afe4733c53e46620b72f",
@@ -1514,10 +1514,10 @@
    "size": 3885328,
    "url": "https://raw.githubusercontent.com/decoryah/Arcade-TaitoLSystem_MiSTer/c1c0df31a1a23e53c3c3e947f55851760e21c286/releases/taitol_20261116.rbf"
   },
-  "_Arcade/cores/tecmosys_20261118.rbf": {
-   "hash": "99ffa1300ba6ccc0775271c7bb38aba7",
-   "size": 3668324,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-TecmoSystem_MiSTer/9002e25e8345e0f9296fdc970171298d5861c487/releases/tecmosys_20261118.rbf"
+  "_Arcade/cores/tecmosys_20261121d.rbf": {
+   "hash": "745cbe8bd464166390408a55312e5fc6",
+   "size": 3669616,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-TecmoSystem_MiSTer/df40939251042575c7b511fdfbd1a61802020d14/releases/tecmosys_20261121d.rbf"
   },
   "_Arcade/cores/violentstorm_20261025.rbf": {
    "hash": "f7e3c1b859ef6420e632ec883fa30088",
