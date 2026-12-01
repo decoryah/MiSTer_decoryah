@@ -2,7 +2,7 @@
  "db_id": "decoryah/MiSTer_decoryah",
  "db_url": "https://raw.githubusercontent.com/decoryah/MiSTer_decoryah/db/db.json.zip",
  "v": 1,
- "timestamp": 1795289635,
+ "timestamp": 1796093230,
  "files": {
   "_Arcade/_Decoryah/_Aquarium/Aquarium (US).mra": {
    "hash": "8ee3816c34f64dde08e19791f3962721",
@@ -168,6 +168,176 @@
    "hash": "ec10a5437aad7c7adab0fcd201da2704",
    "size": 3806,
    "url": "https://raw.githubusercontent.com/decoryah/Arcade-AtariGX2_MiSTer/0385a9995512a5d07024f93322c9baeaa14a501f/mra/_alternatives/_Space%20Lords/Space%20Lords%20%28rev%20B%29.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/Animal Basket.mra": {
+   "hash": "2d0b2ddd06e651418db9ff872d84b4ee",
+   "size": 2909,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/Animal%20Basket.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/Demolish Fist.mra": {
+   "hash": "973bde835a4a5cf6b9a4677af7311a2d",
+   "size": 2474,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/Demolish%20Fist.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/Dolphin Blue.mra": {
+   "hash": "40d90bf5f5c0af1fbb31fbcffa1e8e5a",
+   "size": 3171,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/Dolphin%20Blue.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/Fist Of The North Star.mra": {
+   "hash": "c40918e777b92a82b67402258d6ce0d9",
+   "size": 2496,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/Fist%20Of%20The%20North%20Star.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/Guilty Gear Isuka.mra": {
+   "hash": "0bbafdc00ebb617f34f768c22b622d44",
+   "size": 2632,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/Guilty%20Gear%20Isuka.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/Guilty Gear X ver. 1.5.mra": {
+   "hash": "a3d4e4755b6ee165c845b256808dc71e",
+   "size": 2473,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/Guilty%20Gear%20X%20ver.%201.5.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/Knights of Valour - The Seven Spirits.mra": {
+   "hash": "d328fef51c7a193c62d3a8c55d6603d2",
+   "size": 2511,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/Knights%20of%20Valour%20-%20The%20Seven%20Spirits.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/Metal Slug 6.mra": {
+   "hash": "dd877e677b7c11af2b06749ee1450a73",
+   "size": 3299,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/Metal%20Slug%206.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/NeoGeo Battle Coliseum.mra": {
+   "hash": "106496bab6095f926014e3e2eca4e5b4",
+   "size": 4549,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/NeoGeo%20Battle%20Coliseum.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/Salaryman Kintaro.mra": {
+   "hash": "840b6c587a3b0fdda315d72454f2adaa",
+   "size": 3340,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/Salaryman%20Kintaro.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/Samurai Shodown VI.mra": {
+   "hash": "e140950b4c0c72a26ba2e1c58c203812",
+   "size": 4579,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/Samurai%20Shodown%20VI.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/Sushi Bar.mra": {
+   "hash": "5a17b6804878448a63b5fcb20390c8b9",
+   "size": 4709,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/Sushi%20Bar.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/The King of Fighters NeoWave.mra": {
+   "hash": "43ecd6691e3f66cf885e57e356144d88",
+   "size": 3264,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/The%20King%20of%20Fighters%20NeoWave.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/The King of Fighters XI.mra": {
+   "hash": "84b44bac12140d7e4f2883b54a1b0120",
+   "size": 4565,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/The%20King%20of%20Fighters%20XI.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/The Rumble Fish 2.mra": {
+   "hash": "8867ef58ca8a8395e1e688d1b6f5a9b7",
+   "size": 3459,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/The%20Rumble%20Fish%202.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/The Rumble Fish.mra": {
+   "hash": "63ba01dbb056501dd1b3d46e1da8cce5",
+   "size": 2505,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/The%20Rumble%20Fish.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/WaiWai Drive.mra": {
+   "hash": "f14777f1f58775657d6e824f0e58eb69",
+   "size": 1992,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/WaiWai%20Drive.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_Animal Basket/Animal Basket (19 Jan 2005).mra": {
+   "hash": "4ed32bedc6b17ca6ddc75b96148ee648",
+   "size": 1337,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_alternatives/_Animal%20Basket/Animal%20Basket%20%2819%20Jan%202005%29.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_NeoGeo Battle Coliseum/NeoGeo Battle Coliseum (Japan).mra": {
+   "hash": "140018a74681f15c2278ddb08ed2b754",
+   "size": 4676,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_alternatives/_NeoGeo%20Battle%20Coliseum/NeoGeo%20Battle%20Coliseum%20%28Japan%29.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_The King of Fighters NeoWave/The King of Fighters NeoWave (Japan).mra": {
+   "hash": "51f1ef20f427edb21b6d3877c819fa86",
+   "size": 3340,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_alternatives/_The%20King%20of%20Fighters%20NeoWave/The%20King%20of%20Fighters%20NeoWave%20%28Japan%29.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_The Rumble Fish 2/The Rumble Fish 2 (prototype).mra": {
+   "hash": "4607ff508d2fb2ab471e96af39d44bd7",
+   "size": 2798,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_alternatives/_The%20Rumble%20Fish%202/The%20Rumble%20Fish%202%20%28prototype%29.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_The Rumble Fish/The Rumble Fish (prototype).mra": {
+   "hash": "98724974439423437faded968244888c",
+   "size": 2790,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_alternatives/_The%20Rumble%20Fish/The%20Rumble%20Fish%20%28prototype%29.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/Block Pong-Pong.mra": {
+   "hash": "dd0b05a95b7fda826c2bc8c255acd5fb",
+   "size": 2022,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_preliminary/Block%20Pong-Pong.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/Dirty Pigskin Football.mra": {
+   "hash": "ca2fa33876d16920049b56bc995a908e",
+   "size": 1688,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_preliminary/Dirty%20Pigskin%20Football.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/Extreme Hunting 2.mra": {
+   "hash": "3a5d1a3ba75ea9270afefca859662c47",
+   "size": 1644,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_preliminary/Extreme%20Hunting%202.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/Extreme Hunting.mra": {
+   "hash": "5abee994d4d69f5daaeecd1d298031c5",
+   "size": 3216,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_preliminary/Extreme%20Hunting.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/Faster Than Speed.mra": {
+   "hash": "004196b78972e74c3e339e75de6fbca4",
+   "size": 4091,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_preliminary/Faster%20Than%20Speed.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/Maximum Speed.mra": {
+   "hash": "0f8142c222f332da074a2142b99cab13",
+   "size": 4040,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_preliminary/Maximum%20Speed.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/Ranger Mission.mra": {
+   "hash": "98838ee476a588e160f8871a9edf599b",
+   "size": 3166,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_preliminary/Ranger%20Mission.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/Sega Bass Fishing Challenge Version A.mra": {
+   "hash": "e1517ad772da68ab9b9b5b0a3d5d5e50",
+   "size": 1652,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_preliminary/Sega%20Bass%20Fishing%20Challenge%20Version%20A.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/Sega Clay Challenge.mra": {
+   "hash": "5112ad94c038295f7146b718f3103873",
+   "size": 1857,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_preliminary/Sega%20Clay%20Challenge.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/Sports Shooting USA.mra": {
+   "hash": "c802060c5ee3bf587065e39cfde1810e",
+   "size": 3924,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_preliminary/Sports%20Shooting%20USA.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/Victory Furlong.mra": {
+   "hash": "7f552cbd0d4dd2cffdf1f7d5475c759a",
+   "size": 3342,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_preliminary/Victory%20Furlong.mra"
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/_alternatives/_Sega Bass Fishing Challenge Version A/Sega Bass Fishing Challenge.mra": {
+   "hash": "38e9a09f21e48ae8dac78f44bafdea47",
+   "size": 1752,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/mra/_DV1/_preliminary/_alternatives/_Sega%20Bass%20Fishing%20Challenge%20Version%20A/Sega%20Bass%20Fishing%20Challenge.mra"
   },
   "_Arcade/_Decoryah/_BlockHole/Block Hole.mra": {
    "hash": "1a9761c95864563dae02c84b16b99469",
@@ -1329,6 +1499,11 @@
    "size": 3699,
    "url": "https://raw.githubusercontent.com/decoryah/Arcade-ViolentStorm_MiSTer/4925a7a3e63881c70e916bbb9fbed6629b0ffeac/mra/Violent%20Storm%20%28World%20ver%20EAC%29.mra"
   },
+  "_Arcade/cores/AtomiswaveDV1_20261130.rbf": {
+   "hash": "6e69a0c69805397734d4876c7077122a",
+   "size": 4345944,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/0d9a5e3b4987562a6db64f2e0f2a6cadb99f135b/releases/AtomiswaveDV1_20261130.rbf"
+  },
   "_Arcade/cores/KonamiM2Heat_20261121.rbf": {
    "hash": "1c985e8bebe48884d98e388b273d08b0",
    "size": 4377568,
@@ -1530,6 +1705,12 @@
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/3kokushi.zip",
    "overwrite": false
   },
+  "games/mame/anmlbskt.zip": {
+   "hash": "8650e7d8d872f86ee7302c70d2e6c7fc",
+   "size": 62540617,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/anmlbskt.zip",
+   "overwrite": false
+  },
   "games/mame/aquarium.zip": {
    "hash": "e9a03453c96d55644cac0b6df236a352",
    "size": 1145883,
@@ -1650,6 +1831,12 @@
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/area51mx.zip",
    "overwrite": false
   },
+  "games/mame/awbios.zip": {
+   "hash": "85254fbe320ca82a768ec2c26bb08def",
+   "size": 42296,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/awbios.zip",
+   "overwrite": false
+  },
   "games/mame/balcube.zip": {
    "hash": "95ca0373ed3a98c654fb93f4e67b18e6",
    "size": 3518589,
@@ -1662,6 +1849,12 @@
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/bangball.zip",
    "overwrite": false
   },
+  "games/mame/basschal.zip": {
+   "hash": "de61485a8fab30f2cbd44a0c5cbc9625",
+   "size": 193453760,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/basschal.zip",
+   "overwrite": false
+  },
   "games/mame/bestri.zip": {
    "hash": "1b8565f56b9a5ab48632ea293da3606c",
    "size": 3537876,
@@ -1672,6 +1865,12 @@
    "hash": "781af44cf217a8317ae970270b4fe5a5",
    "size": 244996,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/blockhl.zip",
+   "overwrite": false
+  },
+  "games/mame/blokpong.zip": {
+   "hash": "455774dcd78f659f5f186ca1a2cb4357",
+   "size": 29078191,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/blokpong.zip",
    "overwrite": false
   },
   "games/mame/blzntrnd.zip": {
@@ -1696,6 +1895,12 @@
    "hash": "c4d0a8367cb8b03dc72bbf0063428ad1",
    "size": 1013439,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/champwr.zip",
+   "overwrite": false
+  },
+  "games/mame/claychal.zip": {
+   "hash": "d1e885529c550be7f4717dc6882b9911",
+   "size": 108072675,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/claychal.zip",
    "overwrite": false
   },
   "games/mame/crospang.zip": {
@@ -1734,6 +1939,12 @@
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/deerhunt.zip",
    "overwrite": false
   },
+  "games/mame/demofist.zip": {
+   "hash": "5e8347cf6bad4148da10942d22a61d1f",
+   "size": 109596850,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/demofist.zip",
+   "overwrite": false
+  },
   "games/mame/deroon.zip": {
    "hash": "bbc9efca649eb2d5a7a547624ba272fe",
    "size": 4216728,
@@ -1746,6 +1957,12 @@
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dharma.zip",
    "overwrite": false
   },
+  "games/mame/dirtypig.zip": {
+   "hash": "9abb25f374e53222189c79b43f067b8b",
+   "size": 120566660,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dirtypig.zip",
+   "overwrite": false
+  },
   "games/mame/dokyusei.zip": {
    "hash": "22ed7030ed5d18c57ffecf8faba1334b",
    "size": 2525275,
@@ -1756,6 +1973,12 @@
    "hash": "0e14ea5c92f78a3b7f9abb171a57ca53",
    "size": 7090291,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dokyusp.zip",
+   "overwrite": false
+  },
+  "games/mame/dolphin.zip": {
+   "hash": "1fc2018c8548953116f457a52f6569aa",
+   "size": 82591393,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dolphin.zip",
    "overwrite": false
   },
   "games/mame/evilngt.zip": {
@@ -1788,10 +2011,22 @@
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/footbpow.zip",
    "overwrite": false
   },
+  "games/mame/fotns.zip": {
+   "hash": "85ebeb3feb9640fbd8caaedd15d33b3f",
+   "size": 117663839,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/fotns.zip",
+   "overwrite": false
+  },
   "games/mame/freezeat.zip": {
    "hash": "6159d07191604cd322816c3c041652af",
    "size": 62800128,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/freezeat.zip",
+   "overwrite": false
+  },
+  "games/mame/ftspeed.zip": {
+   "hash": "8dfdd9886d089fcdfa912c958658ca74",
+   "size": 96921181,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ftspeed.zip",
    "overwrite": false
   },
   "games/mame/gaiapols.zip": {
@@ -1810,6 +2045,18 @@
    "hash": "15e8e9a06b171921c6b8188cbaffd089",
    "size": 16379149,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/gakusai2.zip",
+   "overwrite": false
+  },
+  "games/mame/ggisuka.zip": {
+   "hash": "ff9f731c358f10e4e3aeda4f4e126c28",
+   "size": 132001488,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ggisuka.zip",
+   "overwrite": false
+  },
+  "games/mame/ggx15.zip": {
+   "hash": "7043453add5acc0f84626a7a82c39693",
+   "size": 113527552,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ggx15.zip",
    "overwrite": false
   },
   "games/mame/grdians.zip": {
@@ -1896,6 +2143,18 @@
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/kof98umh.zip",
    "overwrite": false
   },
+  "games/mame/kofnw.zip": {
+   "hash": "2d75d724d513a360f7a7cda52810b2fb",
+   "size": 104084565,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/kofnw.zip",
+   "overwrite": false
+  },
+  "games/mame/kofxi.zip": {
+   "hash": "5fabd38ba0a86d55aef3bec231cc102d",
+   "size": 233064957,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/kofxi.zip",
+   "overwrite": false
+  },
   "games/mame/kov2nl.zip": {
    "hash": "48d8abaadcb09bb8ec4027dfbeebf571",
    "size": 80635009,
@@ -1906,6 +2165,12 @@
    "hash": "10a0c25857b571dc9f3f97013a79d19f",
    "size": 137588931,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/kov3.zip",
+   "overwrite": false
+  },
+  "games/mame/kov7sprt.zip": {
+   "hash": "a0cf419fab8199b0a1b3f65a4bc5cec4",
+   "size": 109190277,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/kov7sprt.zip",
    "overwrite": false
   },
   "games/mame/kurikint.zip": {
@@ -1930,6 +2195,12 @@
    "hash": "f2004151fde1a25e0741f13c69a00f1f",
    "size": 647503,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/maxforce.zip",
+   "overwrite": false
+  },
+  "games/mame/maxspeed.zip": {
+   "hash": "4e130cac24cb824a5366cf0bc0902f71",
+   "size": 73003488,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/maxspeed.zip",
    "overwrite": false
   },
   "games/mame/mcatadv.zip": {
@@ -1974,6 +2245,12 @@
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/msgogo.zip",
    "overwrite": false
   },
+  "games/mame/mslug6.zip": {
+   "hash": "b9ba25094997b67d7ade1f27cc6da47f",
+   "size": 131431954,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/mslug6.zip",
+   "overwrite": false
+  },
   "games/mame/myangel.zip": {
    "hash": "1a1f13ce25e0111a79f6680f45a49bb2",
    "size": 7770190,
@@ -1996,6 +2273,12 @@
    "hash": "dd81d5cd659c81b9c7f4b8969312f87f",
    "size": 2310438,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/naname.zip",
+   "overwrite": false
+  },
+  "games/mame/ngbc.zip": {
+   "hash": "9de30def7a9eac9c142c2652dd15278e",
+   "size": 219546093,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ngbc.zip",
    "overwrite": false
   },
   "games/mame/nost.zip": {
@@ -2136,6 +2419,36 @@
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/raimais.zip",
    "overwrite": false
   },
+  "games/mame/rangrmsn.zip": {
+   "hash": "86031711d4e3ffabdcf5615068d439b7",
+   "size": 81514419,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/rangrmsn.zip",
+   "overwrite": false
+  },
+  "games/mame/rumblef.zip": {
+   "hash": "065a405165f8938d2778e58f9f8157d0",
+   "size": 228862980,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/rumblef.zip",
+   "overwrite": false
+  },
+  "games/mame/rumblef2.zip": {
+   "hash": "10a0f77766e838998d739b827de8cfd8",
+   "size": 261722068,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/rumblef2.zip",
+   "overwrite": false
+  },
+  "games/mame/salmankt.zip": {
+   "hash": "4631632330a09b000bc7394f14611dbe",
+   "size": 106108971,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/salmankt.zip",
+   "overwrite": false
+  },
+  "games/mame/samsptk.zip": {
+   "hash": "6ad2ce35b25e1b625391c434da007cd7",
+   "size": 217388904,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/samsptk.zip",
+   "overwrite": false
+  },
   "games/mame/silvmil.zip": {
    "hash": "9abbe693a300ad64251dd5f9d51d088a",
    "size": 1796208,
@@ -2166,6 +2479,12 @@
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/speedup.zip",
    "overwrite": false
   },
+  "games/mame/sprtshot.zip": {
+   "hash": "1d72f8f74460cf2389c6f9e2cf0381fc",
+   "size": 58739317,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/sprtshot.zip",
+   "overwrite": false
+  },
   "games/mame/supduck.zip": {
    "hash": "3355bc60f8d132615603a77dad58e5a9",
    "size": 1056134,
@@ -2176,6 +2495,12 @@
    "hash": "9c0f3e0730b76eeb629a45201ffaf1c9",
    "size": 20984377,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/surfplnt.zip",
+   "overwrite": false
+  },
+  "games/mame/sushibar.zip": {
+   "hash": "6401eb09678327eb060d636d5839e84e",
+   "size": 37643239,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/sushibar.zip",
    "overwrite": false
   },
   "games/mame/tkdensho.zip": {
@@ -2214,6 +2539,12 @@
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/vcircle.zip",
    "overwrite": false
   },
+  "games/mame/vfurlong.zip": {
+   "hash": "30a7289cd5263d233af06e052af528d4",
+   "size": 118037329,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/vfurlong.zip",
+   "overwrite": false
+  },
   "games/mame/viostorm.zip": {
    "hash": "c2ec32bb9259a294a1869fef824fbece",
    "size": 21568733,
@@ -2226,10 +2557,28 @@
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/vmetal.zip",
    "overwrite": false
   },
+  "games/mame/waidrive.zip": {
+   "hash": "5e54d1f489218be8d80e51cabc3b20b3",
+   "size": 11947274,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/waidrive.zip",
+   "overwrite": false
+  },
   "games/mame/wschamp.zip": {
    "hash": "8a6b8fcaaa599d330bb3bcd1e5c1036d",
    "size": 23339559,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/wschamp.zip",
+   "overwrite": false
+  },
+  "games/mame/xtrmhnt2.zip": {
+   "hash": "01b8e7ce2cf0d023eeaf1ca3fe44b677",
+   "size": 122106350,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/xtrmhnt2.zip",
+   "overwrite": false
+  },
+  "games/mame/xtrmhunt.zip": {
+   "hash": "4bde7c8ff651f9a8c442aaf7af5dd53d",
+   "size": 104215731,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/xtrmhunt.zip",
    "overwrite": false
   }
  },
@@ -2250,6 +2599,16 @@
   "_Arcade/_Decoryah/_AtariGX2/_alternatives": {},
   "_Arcade/_Decoryah/_AtariGX2/_alternatives/_Moto Frenzy": {},
   "_Arcade/_Decoryah/_AtariGX2/_alternatives/_Space Lords": {},
+  "_Arcade/_Decoryah/_Atomiswave": {},
+  "_Arcade/_Decoryah/_Atomiswave/_alternatives": {},
+  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_Animal Basket": {},
+  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_NeoGeo Battle Coliseum": {},
+  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_The King of Fighters NeoWave": {},
+  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_The Rumble Fish": {},
+  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_The Rumble Fish 2": {},
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary": {},
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/_alternatives": {},
+  "_Arcade/_Decoryah/_Atomiswave/_preliminary/_alternatives/_Sega Bass Fishing Challenge Version A": {},
   "_Arcade/_Decoryah/_BlockHole": {},
   "_Arcade/_Decoryah/_BlockHole/_alternatives": {},
   "_Arcade/_Decoryah/_BlockHole/_alternatives/_Block Hole": {},
