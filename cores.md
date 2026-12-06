@@ -1,13 +1,13 @@
 # Cores in this database
 
-Updated 2026-12-03. 486 files from 31 repositories.
+Updated 2026-12-06. 486 files from 31 repositories.
 
 | Repository | MRA folder | Builds | Latest build | MRAs |
 |---|---|---|---|---|
 | [decoryah/Arcade-Aquarium_MiSTer](https://github.com/decoryah/Arcade-Aquarium_MiSTer) | `_Arcade/_Decoryah/_Aquarium` | `aquarium_20261025c.rbf` | 2026-10-25 | 2 |
 | [decoryah/Arcade-ArcadiaSystems_MiSTer](https://github.com/decoryah/Arcade-ArcadiaSystems_MiSTer) | `_Arcade/_Decoryah/_ArcadiaSystems` | `arcadiasystems_20261021.rbf` | 2026-10-21 | 22 |
 | [decoryah/Arcade-AtariGX2_MiSTer](https://github.com/decoryah/Arcade-AtariGX2_MiSTer) | `_Arcade/_Decoryah/_AtariGX2` | `atarigx2_20261101.rbf` | 2026-11-01 | 9 |
-| [decoryah/Arcade-Atomiswave_MiSTer](https://github.com/decoryah/Arcade-Atomiswave_MiSTer) | `_Arcade/_Decoryah/_Atomiswave` | `AtomiswaveDV1_20261202.rbf` | 2026-12-02 | 34 |
+| [decoryah/Arcade-Atomiswave_MiSTer](https://github.com/decoryah/Arcade-Atomiswave_MiSTer) | `_Arcade/_Decoryah/_Atomiswave` | `AtomiswaveDV1_20261206.rbf` | 2026-12-06 | 34 |
 | [decoryah/Arcade-BlockHole_MiSTer](https://github.com/decoryah/Arcade-BlockHole_MiSTer) | `_Arcade/_Decoryah/_BlockHole` | `blockhl_20261103.rbf` | 2026-11-03 | 2 |
 | [decoryah/Arcade-CoJag_MiSTer](https://github.com/decoryah/Arcade-CoJag_MiSTer) | `_Arcade/_Decoryah/_CoJag` | `cojag020_20261110d.rbf`, `cojagr3k_20261110d.rbf` | 2026-11-10 | 19 |
 | [decoryah/Arcade-CrossPang_MiSTer](https://github.com/decoryah/Arcade-CrossPang_MiSTer) | `_Arcade/_Decoryah/_CrossPang` | `crospang_20261019.rbf` | 2026-10-19 | 6 |
