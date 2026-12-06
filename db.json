@@ -2,7 +2,7 @@
  "db_id": "decoryah/MiSTer_decoryah",
  "db_url": "https://raw.githubusercontent.com/decoryah/MiSTer_decoryah/db/db.json.zip",
  "v": 1,
- "timestamp": 1796543646,
+ "timestamp": 1796596197,
  "files": {
   "_Arcade/_Decoryah/_Aquarium/Aquarium (US).mra": {
    "hash": "8ee3816c34f64dde08e19791f3962721",
@@ -1044,6 +1044,141 @@
    "size": 4368,
    "url": "https://raw.githubusercontent.com/decoryah/Arcade-MysticWarriors_MiSTer/80efb440747a62be84a275d5321a2e9d543fd9ce/mra/Mystic%20Warriors%20%28World%20ver%20EAA%29.mra"
   },
+  "_Arcade/_Decoryah/_Naomi/Cannon Spike - Gun Spike.mra": {
+   "hash": "c7ad67fb6e38e8d99cd1321feb7f65b9",
+   "size": 5129,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Cannon%20Spike%20-%20Gun%20Spike.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Capcom Vs. SNK - Millennium Fight 2000 (Rev C).mra": {
+   "hash": "95334d8524bdd62ee0205ac04a656f1c",
+   "size": 5529,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Cosmic Smash (Rev A).mra": {
+   "hash": "a2271f5de6a748057d01b5a677463879",
+   "size": 4849,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Cosmic%20Smash%20%28Rev%20A%29.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Dead or Alive 2 Millennium.mra": {
+   "hash": "7486f35ee883a405a881f246962458db",
+   "size": 5354,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Dead%20or%20Alive%202%20Millennium.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Giant Gram - All Japan Pro Wrestling 2 (Japan).mra": {
+   "hash": "6fee421809d934d609f31a167cfcca7c",
+   "size": 6583,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Giant%20Gram%20-%20All%20Japan%20Pro%20Wrestling%202%20%28Japan%29.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Giga Wing 2.mra": {
+   "hash": "bf57c9a041e8b407612e212cfdcf0977",
+   "size": 4743,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Giga%20Wing%202.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Guilty Gear X.mra": {
+   "hash": "d272461c04be233ae5d81fa89e43ba5e",
+   "size": 5206,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Guilty%20Gear%20X.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Heavy Metal - Geomatrix (Rev B).mra": {
+   "hash": "9ce8cef587b7dbde2560feea3503be29",
+   "size": 5009,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Heavy%20Metal%20-%20Geomatrix%20%28Rev%20B%29.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Kasei Channel Mars TV (Japan).mra": {
+   "hash": "cfdff755bb83cab1ef3f9128873739ed",
+   "size": 5321,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Kasei%20Channel%20Mars%20TV%20%28Japan%29.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Marvel Vs. Capcom 2 - New Age of Heroes (USA, Rev A).mra": {
+   "hash": "16ce299cd98d47cb4c796f89302d1b01",
+   "size": 4994,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Marvel%20Vs.%20Capcom%202%20-%20New%20Age%20of%20Heroes%20%28USA%2C%20Rev%20A%29.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Mobile Suit Gundam - Federation Vs. Zeon.mra": {
+   "hash": "8872ffc62784da975132e7b875d42e82",
+   "size": 5211,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Mobile%20Suit%20Gundam%20-%20Federation%20Vs.%20Zeon.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Power Stone 2.mra": {
+   "hash": "d544a77199e4278b22c9630f1e809745",
+   "size": 4901,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Power%20Stone%202.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Power Stone.mra": {
+   "hash": "176c622303ded9b4b06bfafee2f063bf",
+   "size": 4891,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Power%20Stone.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Project Justice - Moero! Justice Gakuen (Rev B).mra": {
+   "hash": "ef86d3389b9f2cc9f10bfa2e4e49c257",
+   "size": 5290,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Project%20Justice%20-%20Moero%21%20Justice%20Gakuen%20%28Rev%20B%29.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Puyo Puyo Da! (Japan).mra": {
+   "hash": "8a06a9fc2d260bf00e02b6dce2de7771",
+   "size": 5669,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Puyo%20Puyo%20Da%21%20%28Japan%29.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Shin Nihon Pro Wrestling Toukon Retsuden 4 Arcade Edition (Japan, TRF1 Ver.A).mra": {
+   "hash": "fbf711b1584f109d3721947c31b82d66",
+   "size": 4864,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Shin%20Nihon%20Pro%20Wrestling%20Toukon%20Retsuden%204%20Arcade%20Edition%20%28Japan%2C%20TRF1%20Ver.A%29.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Slashout.mra": {
+   "hash": "8e04f56873544da840b71c803e3b3607",
+   "size": 5443,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Slashout.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Spawn - In the Demon's Hand (Rev B).mra": {
+   "hash": "a9e88752aeb1a9e3df44e36cc2704736",
+   "size": 4971,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Spawn%20-%20In%20the%20Demon%27s%20Hand%20%28Rev%20B%29.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Toy Fighter.mra": {
+   "hash": "e8f595e80f1f0fabf40240c0b1f12d88",
+   "size": 6633,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Toy%20Fighter.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Virtua NBA (USA).mra": {
+   "hash": "0a9c95ee213e8b97be2adf867bf3e890",
+   "size": 5718,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Virtua%20NBA%20%28USA%29.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Virtua Striker 2 Ver. 2000 (Rev C).mra": {
+   "hash": "629e1ed75d7c4033e229bb90360bbb56",
+   "size": 6100,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Virtua%20Striker%202%20Ver.%202000%20%28Rev%20C%29.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Virtua Tennis - Power Smash.mra": {
+   "hash": "2636b308e22d0eaa1f3f96878cb68fa1",
+   "size": 5005,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Virtua%20Tennis%20-%20Power%20Smash.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/WWF Royal Rumble.mra": {
+   "hash": "cab43720440a90794c896336b6715962",
+   "size": 5022,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/WWF%20Royal%20Rumble.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/Zero Gunner 2.mra": {
+   "hash": "44a2afdece5bf14441494b65e6464069",
+   "size": 4702,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Zero%20Gunner%202.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)/Capcom Vs. SNK - Millennium Fight 2000 (Rev A).mra": {
+   "hash": "50cec1d2788e9fed17b095d422c9866f",
+   "size": 5603,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/_alternatives/_Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20A%29.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)/Capcom Vs. SNK - Millennium Fight 2000.mra": {
+   "hash": "bdbd7ac21df2544d4618d131c3861c14",
+   "size": 5594,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/_alternatives/_Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000.mra"
+  },
+  "_Arcade/_Decoryah/_Naomi/_preliminary/Nittere Shiki! Mirai Yosou Studio - NTV Future Forecast Studio (Japan, Rev A).mra": {
+   "hash": "269fbd2b8f826cd1a77bfd818785d277",
+   "size": 6282,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/_preliminary/Nittere%20Shiki%21%20Mirai%20Yosou%20Studio%20-%20NTV%20Future%20Forecast%20Studio%20%28Japan%2C%20Rev%20A%29.mra"
+  },
   "_Arcade/_Decoryah/_OhMyGod/Naname de Magic! (Japan).mra": {
    "hash": "acfff3c20b83e0abae487b8f1849ef00",
    "size": 2458,
@@ -1524,6 +1659,11 @@
    "size": 4515764,
    "url": "https://raw.githubusercontent.com/decoryah/Arcade-KonamiM2_MiSTer/5e9834349f2d6e8fdfdaced63d26b60b5c6f3fea/releases/KonamiM2_20261121.rbf"
   },
+  "_Arcade/cores/NaomiDV1_20261206.rbf": {
+   "hash": "6b07da13c3ddaeffee98b0eb2954a6f2",
+   "size": 4545232,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/releases/NaomiDV1_20261206.rbf"
+  },
   "_Arcade/cores/PGM2_20261017e.rbf": {
    "hash": "9113c0882f0ceb9b8578c76c81c3077f",
    "size": 4290356,
@@ -1703,883 +1843,1212 @@
    "hash": "6bfa22165bcc85fef6cc98a7e5650621",
    "size": 1145521,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/3kokushi.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/anmlbskt.zip": {
    "hash": "8650e7d8d872f86ee7302c70d2e6c7fc",
    "size": 62540617,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/anmlbskt.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/aquarium.zip": {
    "hash": "e9a03453c96d55644cac0b6df236a352",
    "size": 1145883,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/aquarium.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_airh.zip": {
    "hash": "5926413c75af035f4bb69e64622f6d76",
    "size": 119002,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_airh.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_argh.zip": {
    "hash": "7aba4b56c4bb0e06650a8b33bc8600ae",
    "size": 663982,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_argh.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_bios.zip": {
    "hash": "37e9746f4491aa2df9a83729d1a93620",
    "size": 681355,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_bios.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_blast.zip": {
    "hash": "2d2494175583eb79a747f0e46ec193f3",
    "size": 202207,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_blast.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_bowl.zip": {
    "hash": "a210e391d7b75fa6d4adb3bcb4d0749b",
    "size": 118738,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_bowl.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_dart.zip": {
    "hash": "3dd1c78ede3fdcc714cc21c3975d71c3",
    "size": 650171,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_dart.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_dlta.zip": {
    "hash": "2d52f562e88d8c00700c18ac0e35ec0c",
    "size": 743636,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_dlta.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_fast.zip": {
    "hash": "b9c326c5735c0adcf2c4dd87c4866787",
    "size": 781994,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_fast.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_ldrb.zip": {
    "hash": "5c7acc9ed683dc26e17c580068316c10",
    "size": 572632,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_ldrb.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_ninj.zip": {
    "hash": "ee1d81b3dad03e2d1302cf7d95b7896b",
    "size": 659813,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_ninj.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_pm.zip": {
    "hash": "c34453ed7104ad3fb615ed8bfe7725fb",
    "size": 124412,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_pm.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_rdwr.zip": {
    "hash": "4dc3629f0308eb4043fab1d436384683",
    "size": 233074,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_rdwr.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_sdwr.zip": {
    "hash": "0da262ccd1b71495e6a9fcd646331a65",
    "size": 507919,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_sdwr.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_socc.zip": {
    "hash": "4f639677b31efdce456eb222002a6d0a",
    "size": 370059,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_socc.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_spot.zip": {
    "hash": "03fa639866171c476ae871537091dad5",
    "size": 451301,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_spot.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_sprg.zip": {
    "hash": "5b81d7bbc02c5c9e8b222c973bf0ee67",
    "size": 251388,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_sprg.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ar_xeon.zip": {
    "hash": "a9f4810af017770f548fec47a50b74cb",
    "size": 263885,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ar_xeon.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/area51.zip": {
    "hash": "524479b434855d3c07b1e79bd924406b",
    "size": 2570762,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/area51.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/area51mx.zip": {
    "hash": "6289fb89785275e5fba0162f47fb87cd",
    "size": 892603,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/area51mx.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/awbios.zip": {
    "hash": "85254fbe320ca82a768ec2c26bb08def",
    "size": 42296,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/awbios.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/balcube.zip": {
    "hash": "95ca0373ed3a98c654fb93f4e67b18e6",
    "size": 3518589,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/balcube.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/bangball.zip": {
    "hash": "3b7d3fe21e5eb4cae6d5e9dabe533b76",
    "size": 8902637,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/bangball.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/basschal.zip": {
    "hash": "de61485a8fab30f2cbd44a0c5cbc9625",
    "size": 193453760,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/basschal.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/bestri.zip": {
    "hash": "1b8565f56b9a5ab48632ea293da3606c",
    "size": 3537876,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/bestri.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/blockhl.zip": {
    "hash": "781af44cf217a8317ae970270b4fe5a5",
    "size": 244996,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/blockhl.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/blokpong.zip": {
    "hash": "455774dcd78f659f5f186ca1a2cb4357",
    "size": 29078191,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/blokpong.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/blzntrnd.zip": {
    "hash": "6a37b71b5b518e1c930473585771f637",
    "size": 14762455,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/blzntrnd.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/btltryst.zip": {
    "hash": "f4d8bd8a2bf7bfb2f1da2847dd65bd86",
    "size": 631289,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/btltryst.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/cachat.zip": {
    "hash": "ee8ad344d7d0e346c3323a5cfcc0a52f",
    "size": 335290,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/cachat.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/capsnk.zip": {
+   "hash": "381fc948c545deccf22e910ab3a773c7",
+   "size": 93547560,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/capsnk.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/champwr.zip": {
    "hash": "c4d0a8367cb8b03dc72bbf0063428ad1",
    "size": 1013439,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/champwr.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/claychal.zip": {
    "hash": "d1e885529c550be7f4717dc6882b9911",
    "size": 108072675,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/claychal.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/crospang.zip": {
    "hash": "f875e80036e6f82be70150f03cecdfc7",
    "size": 604559,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/crospang.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/crshrace.zip": {
    "hash": "0c7c7ac87ecad03fb8dbe1e0b43edb53",
    "size": 4525502,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/crshrace.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/csmash.zip": {
+   "hash": "133b523ce182857fbc4b187bf5a6631b",
+   "size": 36047062,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/csmash.zip",
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/cspike.zip": {
+   "hash": "f871cf616d61d1ddb983447cf2a6103c",
+   "size": 57347306,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/cspike.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/cubybop.zip": {
    "hash": "7adb17e50fc8bb463acddebeceb24ead",
    "size": 354533,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/cubybop.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/daitorid.zip": {
    "hash": "b504ddb8c44b0e9bbf6d8ce9b4f4868f",
    "size": 3488272,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/daitorid.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ddpdojt.zip": {
    "hash": "f16eaa9bfd08bddc4e3e6fde0e097e6f",
    "size": 32569144,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ddpdojt.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/deerhunt.zip": {
    "hash": "0b8ec1b24ca2d1c08e7edb233111bdc5",
    "size": 21280728,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/deerhunt.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/demofist.zip": {
    "hash": "5e8347cf6bad4148da10942d22a61d1f",
    "size": 109596850,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/demofist.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/deroon.zip": {
    "hash": "bbc9efca649eb2d5a7a547624ba272fe",
    "size": 4216728,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/deroon.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/dharma.zip": {
    "hash": "27a50ebb4ae9f066ff862fbb7e3e40cf",
    "size": 3154866,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dharma.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/dirtypig.zip": {
    "hash": "9abb25f374e53222189c79b43f067b8b",
    "size": 120566660,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dirtypig.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/doa2m.zip": {
+   "hash": "6d33166c2c2b08d0a540f410aac84942",
+   "size": 116314276,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/doa2m.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/dokyusei.zip": {
    "hash": "22ed7030ed5d18c57ffecf8faba1334b",
    "size": 2525275,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dokyusei.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/dokyusp.zip": {
    "hash": "0e14ea5c92f78a3b7f9abb171a57ca53",
    "size": 7090291,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dokyusp.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/dolphin.zip": {
    "hash": "1fc2018c8548953116f457a52f6569aa",
    "size": 82591393,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/dolphin.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/evilngt.zip": {
    "hash": "fc4adcc414ae4a4c360ef30deb24240b",
    "size": 3775958,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/evilngt.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/evilston.zip": {
    "hash": "188eb0e8d3335a513f32a68e796f7cbc",
    "size": 605174,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/evilston.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/fhawk.zip": {
    "hash": "fd1671ce1ba6f7804fc5203dd9f58c59",
    "size": 531193,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/fhawk.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/fishfren.zip": {
    "hash": "a70cdc5cb8aab87f2f6d412f69de59b2",
    "size": 6418797,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/fishfren.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/footbpow.zip": {
    "hash": "3fb078596cadc43faaf0f12624301e11",
    "size": 26343975,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/footbpow.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/fotns.zip": {
    "hash": "85ebeb3feb9640fbd8caaedd15d33b3f",
    "size": 117663839,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/fotns.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/freezeat.zip": {
    "hash": "6159d07191604cd322816c3c041652af",
    "size": 62800128,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/freezeat.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ftspeed.zip": {
    "hash": "8dfdd9886d089fcdfa912c958658ca74",
    "size": 96921181,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ftspeed.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/gaiapols.zip": {
    "hash": "4a8b8b0f5ee3a51e01fdd62995f3ac89",
    "size": 8213033,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/gaiapols.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/gakusai.zip": {
    "hash": "c35790bd7e123479a2606fb94cd87130",
    "size": 14595239,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/gakusai.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/gakusai2.zip": {
    "hash": "15e8e9a06b171921c6b8188cbaffd089",
    "size": 16379149,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/gakusai2.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ggisuka.zip": {
    "hash": "ff9f731c358f10e4e3aeda4f4e126c28",
    "size": 132001488,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ggisuka.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/ggram2.zip": {
+   "hash": "445adf6efb65f6d8980322ec5c4ab34d",
+   "size": 50483747,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ggram2.zip",
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/ggx.zip": {
+   "hash": "f5f43e636341389fc4c71282fe111a36",
+   "size": 84061492,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ggx.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ggx15.zip": {
    "hash": "7043453add5acc0f84626a7a82c39693",
    "size": 113527552,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ggx15.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/grdians.zip": {
    "hash": "6978f77a5104e9f28d068bce05829d81",
    "size": 31466027,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/grdians.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/gstrik2.zip": {
    "hash": "8d8e619dc9c92a9e91fb1748261269d8",
    "size": 10567764,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/gstrik2.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/gundamex.zip": {
    "hash": "88a6c1cd2ed1f4e05a763bdc20e0e1c6",
    "size": 7383257,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/gundamex.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/gundmct.zip": {
+   "hash": "eb8e68b3df857a9afdf4f20e2b73a093",
+   "size": 94682561,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/gundmct.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/gunmast.zip": {
    "hash": "b6a335f828f95a4bf115819107ac3c6f",
    "size": 1499140,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/gunmast.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/gunpey.zip": {
    "hash": "84f02fc3c45630a74c35afa899883f08",
    "size": 3918523,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/gunpey.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/gwing2.zip": {
+   "hash": "96d467b05bd7756eae402e475c1f933d",
+   "size": 51078181,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/gwing2.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/heatof11.zip": {
    "hash": "eb40c697af4c730bc5227095a827db12",
    "size": 631442,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/heatof11.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/heuksun.zip": {
    "hash": "743b6eb3779ef407f9b656dcb44420ea",
    "size": 1344601,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/heuksun.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/hexion.zip": {
    "hash": "e18ba2bc519c19afeb9a9f21c04677a6",
    "size": 693167,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/hexion.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/hmgeo.zip": {
+   "hash": "8a54005a4e7d2101512dbdaf03ee6766",
+   "size": 68679919,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/hmgeo.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/horshoes.zip": {
    "hash": "d2bfb5cf69d03cb361592cac22a72be7",
    "size": 268582,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/horshoes.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/hvyunit.zip": {
    "hash": "2693df2b2a2e1edea064dcf27822f325",
    "size": 1198515,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/hvyunit.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/jchan.zip": {
    "hash": "1cb7879feb02eb4a8a65f23c4c5ab57c",
    "size": 21781584,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/jchan.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/jchan2.zip": {
    "hash": "e86807b65f465d66e07ec29425f05da3",
    "size": 21775869,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/jchan2.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/karatour.zip": {
    "hash": "967f174a395cd3f1ce524d47b8f4d6a4",
    "size": 2254191,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/karatour.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/kof98umh.zip": {
    "hash": "08fbaad756a67e23325f49703a2bb5f5",
    "size": 221122982,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/kof98umh.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/kofnw.zip": {
    "hash": "2d75d724d513a360f7a7cda52810b2fb",
    "size": 104084565,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/kofnw.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/kofxi.zip": {
    "hash": "5fabd38ba0a86d55aef3bec231cc102d",
    "size": 233064957,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/kofxi.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/kov2nl.zip": {
    "hash": "48d8abaadcb09bb8ec4027dfbeebf571",
    "size": 80635009,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/kov2nl.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/kov3.zip": {
    "hash": "10a0c25857b571dc9f3f97013a79d19f",
    "size": 137588931,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/kov3.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/kov7sprt.zip": {
    "hash": "a0cf419fab8199b0a1b3f65a4bc5cec4",
    "size": 109190277,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/kov7sprt.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/kurikint.zip": {
    "hash": "ef05ea419b3bbdf02d3cc3e9076eaf20",
    "size": 1278042,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/kurikint.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ladykill.zip": {
    "hash": "55b3c51da2caae1b8031b175d162e399",
    "size": 1747944,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ladykill.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/lastfort.zip": {
    "hash": "c7af79223ce923bef8d06ac4e0f94763",
    "size": 3042501,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/lastfort.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/marstv.zip": {
+   "hash": "f42fe73d37616e34d323ff2f5d64cd8d",
+   "size": 51288919,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/marstv.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/maxforce.zip": {
    "hash": "f2004151fde1a25e0741f13c69a00f1f",
    "size": 647503,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/maxforce.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/maxspeed.zip": {
    "hash": "4e130cac24cb824a5366cf0bc0902f71",
    "size": 73003488,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/maxspeed.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/mcatadv.zip": {
    "hash": "a6f90f943860325071a76c18d69ca5d7",
    "size": 4485469,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/mcatadv.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/metamrph.zip": {
    "hash": "0433469d9153e5a2e4f0e26bae525aca",
    "size": 7344601,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/metamrph.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/mj4simai.zip": {
    "hash": "5b9a622872674b7d5776f11459348e44",
    "size": 15761102,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/mj4simai.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/mmaulers.zip": {
    "hash": "5b19a5bd49db0d9033d0d4b2b9d67531",
    "size": 9061486,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/mmaulers.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/motofren.zip": {
    "hash": "ecf525813769a26e520537649e68f3ca",
    "size": 6316921,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/motofren.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/mouja.zip": {
    "hash": "11cbfc3236f3cc9dfec4947e69076b55",
    "size": 1270990,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/mouja.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/msgogo.zip": {
    "hash": "ef60a78382a96676379d4ffa5789090e",
    "size": 3158919,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/msgogo.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/mslug6.zip": {
    "hash": "b9ba25094997b67d7ade1f27cc6da47f",
    "size": 131431954,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/mslug6.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/mvsc2.zip": {
+   "hash": "d5cc98865f5984a5affbd5edaa32b07e",
+   "size": 84684640,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/mvsc2.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/myangel.zip": {
    "hash": "1a1f13ce25e0111a79f6680f45a49bb2",
    "size": 7770190,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/myangel.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/myangel2.zip": {
    "hash": "033a62a3f5e495ffa9d52655d95947ba",
    "size": 13964012,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/myangel2.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/mystwarr.zip": {
    "hash": "ce6e70247f65a9fe829fb194dad8a1ec",
    "size": 7279918,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/mystwarr.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/naname.zip": {
    "hash": "dd81d5cd659c81b9c7f4b8969312f87f",
    "size": 2310438,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/naname.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/naomi.zip": {
+   "hash": "a6004681ab8555e5192cc2cb8c423373",
+   "size": 10403870,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/naomi.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ngbc.zip": {
    "hash": "9de30def7a9eac9c142c2652dd15278e",
    "size": 219546093,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ngbc.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/nost.zip": {
    "hash": "a1c997e911c4c5ff406d25486d2f2859",
    "size": 3189195,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/nost.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/ntvmys.zip": {
+   "hash": "eecf2bff9c91a50b1850e72641286dfc",
+   "size": 64389542,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ntvmys.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/ohmygod.zip": {
    "hash": "db40d56a0e96cfc564f81a698b4de836",
    "size": 2138976,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/ohmygod.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/opwolf3.zip": {
    "hash": "412bb4bbe2e995bf2240db33951dcca0",
    "size": 8120127,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/opwolf3.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/orleg2.zip": {
    "hash": "d43d348f96d2808273d5944f7d5c4bb1",
    "size": 62161479,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/orleg2.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/palamed.zip": {
    "hash": "a8f9bffdacd17c145e10b526badfb9e6",
    "size": 175126,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/palamed.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/pangpoms.zip": {
    "hash": "0b08da62cd3d151fe67dd34d0e732532",
    "size": 1404177,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/pangpoms.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/penbros.zip": {
    "hash": "d553cdbf89c32fa2235e0eb4376149e4",
    "size": 14457466,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/penbros.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/pitapat.zip": {
    "hash": "21b3908b95922336293588023546db7e",
    "size": 1588300,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/pitapat.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/pjustic.zip": {
+   "hash": "013bbcc6ada348b869b7f01f431382aa",
+   "size": 124071198,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/pjustic.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/plgirls.zip": {
    "hash": "dba6c1245ab84db73b7d1f38d611629c",
    "size": 436521,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/plgirls.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/plgirls2.zip": {
    "hash": "34933b0b66f5dae9713d04be492840bf",
    "size": 828613,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/plgirls2.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/plotting.zip": {
    "hash": "7f0a43d8665c46e70ba9ce7db1a4ad73",
    "size": 238746,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/plotting.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/plygonet.zip": {
    "hash": "65456d7fc687448d3643985a503fe9b7",
    "size": 2307132,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/plygonet.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/poitto.zip": {
    "hash": "c910fee47df99348840f229760aeaccb",
    "size": 1154842,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/poitto.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/polynetw.zip": {
    "hash": "baf38c65a205ba8b6978cbd5f7159461",
    "size": 4042874,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/polynetw.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/polystar.zip": {
    "hash": "1348570df1c8575457e0f520e8f5011d",
    "size": 709579,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/polystar.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/pstone.zip": {
+   "hash": "63e026bf487ee9b0bbc8295b9ed62126",
+   "size": 36436166,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/pstone.zip",
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/pstone2.zip": {
+   "hash": "00e676e9ce91a51f933fbfe02326cd6b",
+   "size": 51736715,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/pstone2.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/pururun.zip": {
    "hash": "d1468a8c38d44da908f04cf346b6f890",
    "size": 1776205,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/pururun.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/puyoda.zip": {
+   "hash": "425979acacab1651716b972458b95cf8",
+   "size": 107112354,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/puyoda.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/puzzli.zip": {
    "hash": "bf534b0c0fbc04480af6307b580992b1",
    "size": 1183648,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/puzzli.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/puzzlove.zip": {
    "hash": "3cadfbc4fb7c393c491615a4c4bd40af",
    "size": 1359367,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/puzzlove.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/puzznic.zip": {
    "hash": "1c52577990267cb15bc8ae15ae055277",
    "size": 413978,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/puzznic.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/pzlbowl.zip": {
    "hash": "95676322c603204c00942631a2bec72f",
    "size": 5900495,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/pzlbowl.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/rabbit.zip": {
    "hash": "4bcd0a317ce3613062688ddf2098e4f2",
    "size": 12733971,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/rabbit.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/radikalb.zip": {
    "hash": "0b2f2166382eeb194637373ce85ece0b",
    "size": 32058696,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/radikalb.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/raimais.zip": {
    "hash": "af24e855efc7c46d3310208572e739cf",
    "size": 1008078,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/raimais.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/rangrmsn.zip": {
    "hash": "86031711d4e3ffabdcf5615068d439b7",
    "size": 81514419,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/rangrmsn.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/rumblef.zip": {
    "hash": "065a405165f8938d2778e58f9f8157d0",
    "size": 228862980,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/rumblef.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/rumblef2.zip": {
    "hash": "10a0f77766e838998d739b827de8cfd8",
    "size": 261722068,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/rumblef2.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/salmankt.zip": {
    "hash": "4631632330a09b000bc7394f14611dbe",
    "size": 106108971,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/salmankt.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/samsptk.zip": {
    "hash": "6ad2ce35b25e1b625391c434da007cd7",
    "size": 217388904,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/samsptk.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/silvmil.zip": {
    "hash": "9abbe693a300ad64251dd5f9d51d088a",
    "size": 1796208,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/silvmil.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/skyalert.zip": {
    "hash": "dd10b81a21c057f2a66b55985551fe07",
    "size": 1167051,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/skyalert.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/slapshot.zip": {
    "hash": "9c68447a0eee034d2f43f2d747b9a4d1",
    "size": 2218826,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/slapshot.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/slasho.zip": {
+   "hash": "7546dc42ad62891b619ee1a9dbdefdb1",
+   "size": 108744673,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/slasho.zip",
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/spawn.zip": {
+   "hash": "9ed07253bd26bd92e72bbf35b5a981ec",
+   "size": 52057228,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/spawn.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/spclords.zip": {
    "hash": "9b0bc2a3a13497151818beb551d82725",
    "size": 8339573,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/spclords.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/speedup.zip": {
    "hash": "3d8e84d246a5fc67a5770854952c42d6",
    "size": 14987451,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/speedup.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/sprtshot.zip": {
    "hash": "1d72f8f74460cf2389c6f9e2cf0381fc",
    "size": 58739317,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/sprtshot.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/supduck.zip": {
    "hash": "3355bc60f8d132615603a77dad58e5a9",
    "size": 1056134,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/supduck.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/surfplnt.zip": {
    "hash": "9c0f3e0730b76eeb629a45201ffaf1c9",
    "size": 20984377,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/surfplnt.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/sushibar.zip": {
    "hash": "6401eb09678327eb060d636d5839e84e",
    "size": 37643239,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/sushibar.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/tkdensho.zip": {
    "hash": "38375fe87e772052c2cfa743417db67d",
    "size": 14721757,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/tkdensho.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/toride2g.zip": {
    "hash": "6f26e1a1d2b2453a9bf913a45e00fc10",
    "size": 4201859,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/toride2g.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/totlvice.zip": {
    "hash": "8c9df6d8b4fbb98a637764592f1afc05",
    "size": 1539266,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/totlvice.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/toukon4.zip": {
+   "hash": "427f904989ff00b6f2031f7c4d7e6296",
+   "size": 218185713,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/toukon4.zip",
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/toyfight.zip": {
+   "hash": "3479046dc018032ab34f8e964771510f",
+   "size": 38940433,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/toyfight.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/trophyh.zip": {
    "hash": "4c0fe9962ee2212da7bfd098a030533f",
    "size": 20251703,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/trophyh.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/turkhunt.zip": {
    "hash": "a6bb14bf9aa7eff38c55d3a8582f6f41",
    "size": 23927669,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/turkhunt.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/vcircle.zip": {
    "hash": "db9ee9cc63ace99209dc9918bf57be68",
    "size": 248358,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/vcircle.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/vfurlong.zip": {
    "hash": "30a7289cd5263d233af06e052af528d4",
    "size": 118037329,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/vfurlong.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/viostorm.zip": {
    "hash": "c2ec32bb9259a294a1869fef824fbece",
    "size": 21568733,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/viostorm.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/virnba.zip": {
+   "hash": "503793a8605a5128639b8be6727c984d",
+   "size": 328118050,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/virnba.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/vmetal.zip": {
    "hash": "8b9670e3266dad13acfe0b6f48620ed9",
    "size": 3802005,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/vmetal.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/vs2_2k.zip": {
+   "hash": "a7105b6aad5b3648b0975704dafe881a",
+   "size": 55762662,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/vs2_2k.zip",
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/vtennis.zip": {
+   "hash": "6e3502075e31bc1550e3479ad031ff7e",
+   "size": 25044701,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/vtennis.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/waidrive.zip": {
    "hash": "5e54d1f489218be8d80e51cabc3b20b3",
    "size": 11947274,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/waidrive.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/wschamp.zip": {
    "hash": "8a6b8fcaaa599d330bb3bcd1e5c1036d",
    "size": 23339559,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/wschamp.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/wwfroyal.zip": {
+   "hash": "6c2672baa1138730c4c24c5f302843d9",
+   "size": 100313238,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/wwfroyal.zip",
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/xtrmhnt2.zip": {
    "hash": "01b8e7ce2cf0d023eeaf1ca3fe44b677",
    "size": 122106350,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/xtrmhnt2.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
   },
   "games/mame/xtrmhunt.zip": {
    "hash": "4bde7c8ff651f9a8c442aaf7af5dd53d",
    "size": 104215731,
    "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/xtrmhunt.zip",
-   "overwrite": false
+   "overwrite": false,
+   "path": "pext"
+  },
+  "games/mame/zerogu2.zip": {
+   "hash": "739f6aff093c5dc80e75276ebfcf9002",
+   "size": 39571625,
+   "url": "https://archive.org/download/mame-roms-merged_/MAME%20ROMs%20%28merged%29/zerogu2.zip",
+   "overwrite": false,
+   "path": "pext"
   }
  },
  "folders": {
@@ -2663,6 +3132,10 @@
   "_Arcade/_Decoryah/_Metro/_alternatives/_Varia Metal": {},
   "_Arcade/_Decoryah/_MonsterMaulers": {},
   "_Arcade/_Decoryah/_MysticWarriors": {},
+  "_Arcade/_Decoryah/_Naomi": {},
+  "_Arcade/_Decoryah/_Naomi/_alternatives": {},
+  "_Arcade/_Decoryah/_Naomi/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)": {},
+  "_Arcade/_Decoryah/_Naomi/_preliminary": {},
   "_Arcade/_Decoryah/_OhMyGod": {},
   "_Arcade/_Decoryah/_Polygonet": {},
   "_Arcade/_Decoryah/_Rabbit": {},
@@ -2702,7 +3175,11 @@
   "_Arcade/_Decoryah/_TecmoSystem/_alternatives/_Toukidenshou - Angel Eyes (VER. 960614)": {},
   "_Arcade/_Decoryah/_ViolentStorm": {},
   "_Arcade/cores": {},
-  "games": {},
-  "games/mame": {}
+  "games": {
+   "path": "pext"
+  },
+  "games/mame": {
+   "path": "pext"
+  }
  }
 }
