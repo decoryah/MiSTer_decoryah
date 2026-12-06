@@ -223,8 +223,14 @@ def scan_repo(full: str, work: str, cfg: dict, cache: dict) -> dict | None:
     def add(dest: str, path: str, sha: str, size: int):
         if sha not in cache:
             cache[sha] = md5_blob(d, sha)
-        entries[dest] = {"hash": cache[sha], "size": size,
-                         "url": f"{RAW}/{full}/{head}/{urllib.parse.quote(path)}"}
+        # entries[dest] = {"hash": cache[sha], "size": size,
+                         # "url": f"{RAW}/{full}/{head}/{urllib.parse.quote(path)}"}
+        entries[dest] = {
+            "hash": cache[sha],
+            "size": size,
+            "url": f"{RAW}/{full}/{head}/{urllib.parse.quote(path)}",
+            "tags": ["arcade", "decoryah"]
+        }    
 
     for when, path, sha, size in builds:
         name = strip_prefix(posixpath.basename(path), cfg["strip_prefix"])
@@ -283,9 +289,11 @@ def assemble(scans: list[dict], db_id: str, db_url: str, external: dict[str, dic
     for dest in files:
         parts = dest.split("/")[:-1]
         for i in range(1, len(parts) + 1):
-            folder = "/".join(parts[:i])
+            folder = "/".join(parts[:i])    
             if folder == "games" or folder == "games/mame":
-                folders[folder] = {"path": "pext"}
+                folders[folder] = {"path": "pext"}    
+            elif folder == "_Arcade" or folder.startswith("_Arcade/"):
+                folders[folder] = {"tags": ["arcade", "decoryah"]}    
             else:
                 folders[folder] = {}
     
@@ -358,10 +366,19 @@ def external_csv(entries: dict[str, dict]) -> str:
     return out.getvalue()
 
 
-def signature(db: dict) -> dict:
-    """What decides whether the database changed: paths, hashes, sizes (not URLs or the timestamp)."""
-    return {p: (e["hash"], e["size"]) for p, e in db.get("files", {}).items()}
+# def signature(db: dict) -> dict:
+    # """What decides whether the database changed: paths, hashes, sizes (not URLs or the timestamp)."""
+    # return {p: (e["hash"], e["size"]) for p, e in db.get("files", {}).items()}
 
+def signature(db: dict) -> dict:
+    """What decides whether the database changed."""
+    return {
+        "files": {
+            p: (e["hash"], e["size"], tuple(e.get("tags", [])))
+            for p, e in db.get("files", {}).items()
+        },
+        "folders": db.get("folders", {})
+    }
 
 def load_json(path: str, default):
     try:
