@@ -273,11 +273,22 @@ def assemble(scans: list[dict], db_id: str, db_url: str, external: dict[str, dic
             files[dest] = e
     for dest, e in (external or {}).items():
         files.setdefault(dest, e)
+    # folders: dict[str, dict] = {}
+    # for dest in files:
+        # parts = dest.split("/")[:-1]
+        # for i in range(1, len(parts) + 1):
+            # folders["/".join(parts[:i])] = {}
+
     folders: dict[str, dict] = {}
     for dest in files:
         parts = dest.split("/")[:-1]
         for i in range(1, len(parts) + 1):
-            folders["/".join(parts[:i])] = {}
+            folder = "/".join(parts[:i])
+            if folder == "games" or folder == "games/mame":
+                folders[folder] = {"path": "pext"}
+            else:
+                folders[folder] = {}
+    
     return {"db_id": db_id, "db_url": db_url, "v": DB_VERSION, "timestamp": int(dt.datetime.now(dt.timezone.utc).timestamp()),
             "files": dict(sorted(files.items())), "folders": dict(sorted(folders.items()))}
 
@@ -324,7 +335,14 @@ def external_files(scans: list[dict], ext: dict, known: dict) -> tuple[dict[str,
             continue
         size, md5 = known[z]
         # overwrite=false: a zip the user already has (from any set) is left alone
-        entries[f"{ext['dest'].strip('/')}/{z}"] = {"hash": md5, "size": size, "url": f"{base}/{urllib.parse.quote(z)}", "overwrite": False}
+        # entries[f"{ext['dest'].strip('/')}/{z}"] = {"hash": md5, "size": size, "url": f"{base}/{urllib.parse.quote(z)}", "overwrite": False}        
+        entries[f"{ext['dest'].strip('/')}/{z}"] = {
+            "hash": md5,
+            "size": size,
+            "url": f"{base}/{urllib.parse.quote(z)}",
+            "overwrite": False,
+            "path": "pext"
+        }        
     # a clone's zip is normally absent from a merged set; the MRA then names its parent too ("clone.zip|parent.zip"),
     # so a zip only counts as missing when none of the zips in its list is available
     missing = sorted({g[0] for s in scans for g in s.get("zip_groups", []) if g and not any(z in known for z in g)}, key=str.lower)
