@@ -2,7 +2,7 @@
  "db_id": "decoryah/MiSTer_decoryah",
  "db_url": "https://raw.githubusercontent.com/decoryah/MiSTer_decoryah/db/db.json.zip",
  "v": 1,
- "timestamp": 1797199212,
+ "timestamp": 1797344102,
  "files": {
   "_Arcade/_Decoryah/_Aquarium/Aquarium (US).mra": {
    "hash": "8ee3816c34f64dde08e19791f3962721",
@@ -1879,7 +1879,7 @@
   "_Arcade/_Decoryah/_Naomi/Cannon Spike - Gun Spike.mra": {
    "hash": "c7ad67fb6e38e8d99cd1321feb7f65b9",
    "size": 5129,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Cannon%20Spike%20-%20Gun%20Spike.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Cannon%20Spike%20-%20Gun%20Spike.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1888,7 +1888,7 @@
   "_Arcade/_Decoryah/_Naomi/Capcom Vs. SNK - Millennium Fight 2000 (Rev C).mra": {
    "hash": "95334d8524bdd62ee0205ac04a656f1c",
    "size": 5529,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1897,7 +1897,7 @@
   "_Arcade/_Decoryah/_Naomi/Cosmic Smash (Rev A).mra": {
    "hash": "a2271f5de6a748057d01b5a677463879",
    "size": 4849,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Cosmic%20Smash%20%28Rev%20A%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Cosmic%20Smash%20%28Rev%20A%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1906,7 +1906,7 @@
   "_Arcade/_Decoryah/_Naomi/Dead or Alive 2 Millennium.mra": {
    "hash": "7486f35ee883a405a881f246962458db",
    "size": 5354,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Dead%20or%20Alive%202%20Millennium.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Dead%20or%20Alive%202%20Millennium.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1915,7 +1915,7 @@
   "_Arcade/_Decoryah/_Naomi/Giant Gram - All Japan Pro Wrestling 2 (Japan).mra": {
    "hash": "6fee421809d934d609f31a167cfcca7c",
    "size": 6583,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Giant%20Gram%20-%20All%20Japan%20Pro%20Wrestling%202%20%28Japan%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Giant%20Gram%20-%20All%20Japan%20Pro%20Wrestling%202%20%28Japan%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1924,7 +1924,7 @@
   "_Arcade/_Decoryah/_Naomi/Giga Wing 2.mra": {
    "hash": "bf57c9a041e8b407612e212cfdcf0977",
    "size": 4743,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Giga%20Wing%202.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Giga%20Wing%202.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1933,7 +1933,7 @@
   "_Arcade/_Decoryah/_Naomi/Guilty Gear X.mra": {
    "hash": "d272461c04be233ae5d81fa89e43ba5e",
    "size": 5206,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Guilty%20Gear%20X.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Guilty%20Gear%20X.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1942,7 +1942,7 @@
   "_Arcade/_Decoryah/_Naomi/Heavy Metal - Geomatrix (Rev B).mra": {
    "hash": "9ce8cef587b7dbde2560feea3503be29",
    "size": 5009,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Heavy%20Metal%20-%20Geomatrix%20%28Rev%20B%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Heavy%20Metal%20-%20Geomatrix%20%28Rev%20B%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1951,7 +1951,7 @@
   "_Arcade/_Decoryah/_Naomi/Kasei Channel Mars TV (Japan).mra": {
    "hash": "cfdff755bb83cab1ef3f9128873739ed",
    "size": 5321,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Kasei%20Channel%20Mars%20TV%20%28Japan%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Kasei%20Channel%20Mars%20TV%20%28Japan%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1960,7 +1960,7 @@
   "_Arcade/_Decoryah/_Naomi/Marvel Vs. Capcom 2 - New Age of Heroes (USA, Rev A).mra": {
    "hash": "16ce299cd98d47cb4c796f89302d1b01",
    "size": 4994,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Marvel%20Vs.%20Capcom%202%20-%20New%20Age%20of%20Heroes%20%28USA%2C%20Rev%20A%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Marvel%20Vs.%20Capcom%202%20-%20New%20Age%20of%20Heroes%20%28USA%2C%20Rev%20A%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1969,7 +1969,7 @@
   "_Arcade/_Decoryah/_Naomi/Mobile Suit Gundam - Federation Vs. Zeon.mra": {
    "hash": "8872ffc62784da975132e7b875d42e82",
    "size": 5211,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Mobile%20Suit%20Gundam%20-%20Federation%20Vs.%20Zeon.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Mobile%20Suit%20Gundam%20-%20Federation%20Vs.%20Zeon.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1978,7 +1978,7 @@
   "_Arcade/_Decoryah/_Naomi/Power Stone 2.mra": {
    "hash": "d544a77199e4278b22c9630f1e809745",
    "size": 4901,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Power%20Stone%202.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Power%20Stone%202.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1987,7 +1987,7 @@
   "_Arcade/_Decoryah/_Naomi/Power Stone.mra": {
    "hash": "176c622303ded9b4b06bfafee2f063bf",
    "size": 4891,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Power%20Stone.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Power%20Stone.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1996,7 +1996,7 @@
   "_Arcade/_Decoryah/_Naomi/Project Justice - Moero! Justice Gakuen (Rev B).mra": {
    "hash": "ef86d3389b9f2cc9f10bfa2e4e49c257",
    "size": 5290,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Project%20Justice%20-%20Moero%21%20Justice%20Gakuen%20%28Rev%20B%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Project%20Justice%20-%20Moero%21%20Justice%20Gakuen%20%28Rev%20B%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2005,7 +2005,7 @@
   "_Arcade/_Decoryah/_Naomi/Puyo Puyo Da! (Japan).mra": {
    "hash": "8a06a9fc2d260bf00e02b6dce2de7771",
    "size": 5669,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Puyo%20Puyo%20Da%21%20%28Japan%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Puyo%20Puyo%20Da%21%20%28Japan%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2014,7 +2014,7 @@
   "_Arcade/_Decoryah/_Naomi/Shin Nihon Pro Wrestling Toukon Retsuden 4 Arcade Edition (Japan, TRF1 Ver.A).mra": {
    "hash": "fbf711b1584f109d3721947c31b82d66",
    "size": 4864,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Shin%20Nihon%20Pro%20Wrestling%20Toukon%20Retsuden%204%20Arcade%20Edition%20%28Japan%2C%20TRF1%20Ver.A%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Shin%20Nihon%20Pro%20Wrestling%20Toukon%20Retsuden%204%20Arcade%20Edition%20%28Japan%2C%20TRF1%20Ver.A%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2023,7 +2023,7 @@
   "_Arcade/_Decoryah/_Naomi/Slashout.mra": {
    "hash": "8e04f56873544da840b71c803e3b3607",
    "size": 5443,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Slashout.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Slashout.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2032,7 +2032,7 @@
   "_Arcade/_Decoryah/_Naomi/Spawn - In the Demon's Hand (Rev B).mra": {
    "hash": "a9e88752aeb1a9e3df44e36cc2704736",
    "size": 4971,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Spawn%20-%20In%20the%20Demon%27s%20Hand%20%28Rev%20B%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Spawn%20-%20In%20the%20Demon%27s%20Hand%20%28Rev%20B%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2041,7 +2041,7 @@
   "_Arcade/_Decoryah/_Naomi/Toy Fighter.mra": {
    "hash": "e8f595e80f1f0fabf40240c0b1f12d88",
    "size": 6633,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Toy%20Fighter.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Toy%20Fighter.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2050,7 +2050,7 @@
   "_Arcade/_Decoryah/_Naomi/Virtua NBA (USA).mra": {
    "hash": "0a9c95ee213e8b97be2adf867bf3e890",
    "size": 5718,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Virtua%20NBA%20%28USA%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Virtua%20NBA%20%28USA%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2059,7 +2059,7 @@
   "_Arcade/_Decoryah/_Naomi/Virtua Striker 2 Ver. 2000 (Rev C).mra": {
    "hash": "629e1ed75d7c4033e229bb90360bbb56",
    "size": 6100,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Virtua%20Striker%202%20Ver.%202000%20%28Rev%20C%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Virtua%20Striker%202%20Ver.%202000%20%28Rev%20C%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2068,7 +2068,7 @@
   "_Arcade/_Decoryah/_Naomi/Virtua Tennis - Power Smash.mra": {
    "hash": "2636b308e22d0eaa1f3f96878cb68fa1",
    "size": 5005,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Virtua%20Tennis%20-%20Power%20Smash.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Virtua%20Tennis%20-%20Power%20Smash.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2077,7 +2077,7 @@
   "_Arcade/_Decoryah/_Naomi/WWF Royal Rumble.mra": {
    "hash": "cab43720440a90794c896336b6715962",
    "size": 5022,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/WWF%20Royal%20Rumble.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/WWF%20Royal%20Rumble.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2086,7 +2086,7 @@
   "_Arcade/_Decoryah/_Naomi/Zero Gunner 2.mra": {
    "hash": "44a2afdece5bf14441494b65e6464069",
    "size": 4702,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/Zero%20Gunner%202.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/Zero%20Gunner%202.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2095,7 +2095,7 @@
   "_Arcade/_Decoryah/_Naomi/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)/Capcom Vs. SNK - Millennium Fight 2000 (Rev A).mra": {
    "hash": "50cec1d2788e9fed17b095d422c9866f",
    "size": 5603,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/_alternatives/_Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20A%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/_alternatives/_Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20A%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2104,7 +2104,7 @@
   "_Arcade/_Decoryah/_Naomi/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)/Capcom Vs. SNK - Millennium Fight 2000.mra": {
    "hash": "bdbd7ac21df2544d4618d131c3861c14",
    "size": 5594,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/_alternatives/_Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/_alternatives/_Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2113,7 +2113,7 @@
   "_Arcade/_Decoryah/_Naomi/_preliminary/Nittere Shiki! Mirai Yosou Studio - NTV Future Forecast Studio (Japan, Rev A).mra": {
    "hash": "269fbd2b8f826cd1a77bfd818785d277",
    "size": 6282,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/mra/_DV1/_preliminary/Nittere%20Shiki%21%20Mirai%20Yosou%20Studio%20-%20NTV%20Future%20Forecast%20Studio%20%28Japan%2C%20Rev%20A%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/mra/_DV1/_preliminary/Nittere%20Shiki%21%20Mirai%20Yosou%20Studio%20-%20NTV%20Future%20Forecast%20Studio%20%28Japan%2C%20Rev%20A%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2983,10 +2983,10 @@
     "decoryah"
    ]
   },
-  "_Arcade/cores/NaomiDV1_20261206.rbf": {
-   "hash": "6b07da13c3ddaeffee98b0eb2954a6f2",
-   "size": 4545232,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/8f6a5b98ecb12aca2f5cc70cb26ba517d1798372/releases/NaomiDV1_20261206.rbf",
+  "_Arcade/cores/NaomiDV1_20261214.rbf": {
+   "hash": "1af21c77a7c8749b8e0326e6489f7496",
+   "size": 4618316,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/d1e1cebfd0708034a3e99f533e0f54a282699b7e/releases/NaomiDV1_20261214.rbf",
    "tags": [
     "arcade",
     "decoryah"
