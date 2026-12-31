@@ -14,6 +14,11 @@ or Downloader like any others):
 db_url = https://raw.githubusercontent.com/decoryah/MiSTer_decoryah/db/db.json.zip
 ```
 
+> **Using a CRT? Start only the games in the `_DV1` folders.** Atomiswave and Naomi come in two builds. The `_DV1`
+> games are for CRTs, VGA monitors and scalers such as the RetroTINK and OSSC. The `_HDMI` games are for HDMI
+> displays only: they always put out 480p at 31 kHz or more, which a 15 kHz CRT can't show and which can damage
+> some older ones.
+
 ## Cores
 
 What is in the database right now. Each run refreshes this list whenever the database changes; the same
@@ -73,6 +78,12 @@ _Arcade/
     │   └── _alternatives/
     │       └── _Pang Pom's/
     │           └── Pang Pom's (Nova).mra
+    ├── _Naomi/
+    │   ├── _DV1/        (CRT, VGA, scalers)
+    │   │   ├── …
+    │   │   └── _alternatives/…
+    │   └── _HDMI/       (HDMI displays only)
+    │       └── …        (the same games)
     ├── _TaitoLSystem/
     │   ├── Puzznic (World).mra
     │   ├── …
@@ -84,7 +95,8 @@ _Arcade/
 
 Each core repository gets its own folder `_Arcade/_Decoryah/_<Name>`, where `<Name>` is the repository name
 without `Arcade-` and `_MiSTer` (`Arcade-MagicalCatAdventure_Nostradamus_MiSTer` → `_MagicalCatAdventure_Nostradamus`).
-Everything below the repository's MRA folder (`_alternatives/…`, `_homebrew/…`) is kept as it is.
+Everything below the repository's MRA folder (`_alternatives/…`, `_homebrew/…`) is kept as it is. Atomiswave and
+Naomi publish their whole `mra/` folder (set in `mra_roots`), so their `_DV1/` and `_HDMI/` sets both come along.
 
 The builds go to `_Arcade/cores/`. MiSTer looks for an MRA's core in the `cores` folder of the first `_` folder
 in the MRA's path (here `_Arcade`), so MRAs nested this deep still find it.

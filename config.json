@@ -6,7 +6,10 @@
   "include": [],
   "strip_prefix": ["Arcade-"],
   "folder_names": {},
-  "mra_roots": {},
+  "mra_roots": {
+    "decoryah/Arcade-Atomiswave_MiSTer": "mra",
+    "decoryah/Arcade-Naomi_MiSTer": "mra"
+  },
   "categories": {},
   "keep_builds": 1
 }
