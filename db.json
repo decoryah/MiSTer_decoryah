@@ -2,7 +2,7 @@
  "db_id": "decoryah/MiSTer_decoryah",
  "db_url": "https://raw.githubusercontent.com/decoryah/MiSTer_decoryah/db/db.json.zip",
  "v": 1,
- "timestamp": 1798529376,
+ "timestamp": 1798679358,
  "files": {
   "_Arcade/_Decoryah/_Aquarium/Aquarium (US).mra": {
    "hash": "8ee3816c34f64dde08e19791f3962721",
@@ -301,307 +301,613 @@
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Animal Basket.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Animal Basket.mra": {
    "hash": "0f02cfd504ccce148457458422d43800",
    "size": 3007,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Animal%20Basket.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Animal%20Basket.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Block Pong-Pong.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Block Pong-Pong.mra": {
    "hash": "6d54b71df148961f8a563de4f63b4984",
    "size": 2120,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Block%20Pong-Pong.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Block%20Pong-Pong.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Demolish Fist.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Demolish Fist.mra": {
    "hash": "ed6fb7ae7a73746909e687657a52204f",
    "size": 12399,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Demolish%20Fist.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Demolish%20Fist.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Dirty Pigskin Football.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Dirty Pigskin Football.mra": {
    "hash": "f19f94b11e023bf6ee8b2abaf1685163",
    "size": 4203,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Dirty%20Pigskin%20Football.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Dirty%20Pigskin%20Football.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Dolphin Blue.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Dolphin Blue.mra": {
    "hash": "ee135ec9e8fed901591357fa59eb9259",
    "size": 12237,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Dolphin%20Blue.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Dolphin%20Blue.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Extreme Hunting 2.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Extreme Hunting 2.mra": {
    "hash": "f76d0286c9de1a9c8c1d43ca6cd373fa",
    "size": 2061,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Extreme%20Hunting%202.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Extreme%20Hunting%202.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Extreme Hunting.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Extreme Hunting.mra": {
    "hash": "ad3d91974747b3f1f4826f8e2cb3871e",
    "size": 6116,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Extreme%20Hunting.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Extreme%20Hunting.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Faster Than Speed.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Faster Than Speed.mra": {
    "hash": "281dd659df9ce99b39601362f543bd45",
    "size": 11781,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Faster%20Than%20Speed.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Faster%20Than%20Speed.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Fist Of The North Star.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Fist Of The North Star.mra": {
    "hash": "842d1a850d2f71aae8971ed11483a8a5",
    "size": 7756,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Fist%20Of%20The%20North%20Star.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Fist%20Of%20The%20North%20Star.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Guilty Gear Isuka.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Guilty Gear Isuka.mra": {
    "hash": "21cc21bf3e68fcc9fa7c12bc94e77169",
    "size": 2730,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Guilty%20Gear%20Isuka.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Guilty%20Gear%20Isuka.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Guilty Gear X ver. 1.5.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Guilty Gear X ver. 1.5.mra": {
    "hash": "3157145a79352f4f22ee441e95eeaba6",
    "size": 2815,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Guilty%20Gear%20X%20ver.%201.5.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Guilty%20Gear%20X%20ver.%201.5.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Knights of Valour - The Seven Spirits.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Knights of Valour - The Seven Spirits.mra": {
    "hash": "bcb0d4f2ec89d770c315de5478c90869",
    "size": 18752,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Knights%20of%20Valour%20-%20The%20Seven%20Spirits.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Knights%20of%20Valour%20-%20The%20Seven%20Spirits.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Maximum Speed.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Maximum Speed.mra": {
    "hash": "fb4d0ac47436bef30387c3ae2d7b35ab",
    "size": 11737,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Maximum%20Speed.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Maximum%20Speed.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Metal Slug 6.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Metal Slug 6.mra": {
    "hash": "33a43a919f1f646d62d9fec27624553f",
    "size": 3397,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Metal%20Slug%206.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Metal%20Slug%206.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/NeoGeo Battle Coliseum.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/NeoGeo Battle Coliseum.mra": {
    "hash": "63a89781155adb4480fa69b1e605dac0",
    "size": 4647,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/NeoGeo%20Battle%20Coliseum.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/NeoGeo%20Battle%20Coliseum.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Ranger Mission.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Ranger Mission.mra": {
    "hash": "4adaa12a18711c1ea3092cbdc3eac55a",
    "size": 10854,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Ranger%20Mission.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Ranger%20Mission.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Salaryman Kintaro.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Salaryman Kintaro.mra": {
    "hash": "235329c9a2925f3bd2f19d1a208e813a",
    "size": 3438,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Salaryman%20Kintaro.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Salaryman%20Kintaro.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Samurai Shodown VI.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Samurai Shodown VI.mra": {
    "hash": "28e014eadb9fd19ab4527bae3e8b8422",
    "size": 4677,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Samurai%20Shodown%20VI.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Samurai%20Shodown%20VI.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Sega Bass Fishing Challenge Version A.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Sega Bass Fishing Challenge Version A.mra": {
    "hash": "7cde53d485da53be75033f35746b8734",
    "size": 4868,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Sega%20Bass%20Fishing%20Challenge%20Version%20A.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Sega%20Bass%20Fishing%20Challenge%20Version%20A.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Sega Clay Challenge.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Sega Clay Challenge.mra": {
    "hash": "6a880730157ffc330da9d8e28de2fa86",
    "size": 1963,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Sega%20Clay%20Challenge.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Sega%20Clay%20Challenge.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Sports Shooting USA.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Sports Shooting USA.mra": {
    "hash": "fc10548d3d6b3b80a024e4795eba8788",
    "size": 12127,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Sports%20Shooting%20USA.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Sports%20Shooting%20USA.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Sushi Bar.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Sushi Bar.mra": {
    "hash": "20cfa2f45e8dce9371479974d1b92287",
    "size": 4827,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Sushi%20Bar.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Sushi%20Bar.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/The King of Fighters NeoWave.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/The King of Fighters NeoWave.mra": {
    "hash": "2027be30aea2592ace6374281b8f866c",
    "size": 3631,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/The%20King%20of%20Fighters%20NeoWave.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/The%20King%20of%20Fighters%20NeoWave.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/The King of Fighters XI.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/The King of Fighters XI.mra": {
    "hash": "95cc84dc97f4cdb70cca6a2aaaf4f8be",
    "size": 4663,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/The%20King%20of%20Fighters%20XI.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/The%20King%20of%20Fighters%20XI.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/The Rumble Fish 2.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/The Rumble Fish 2.mra": {
    "hash": "d068ecc36d9ab4d6eb6874497bca4dc0",
    "size": 11940,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/The%20Rumble%20Fish%202.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/The%20Rumble%20Fish%202.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/The Rumble Fish.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/The Rumble Fish.mra": {
    "hash": "2725cf90f65c44451e056a08fe9e14a4",
    "size": 10976,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/The%20Rumble%20Fish.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/The%20Rumble%20Fish.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/Victory Furlong.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/Victory Furlong.mra": {
    "hash": "bd9c8f3b6d042b93400ab6a8c2bdb517",
    "size": 3802,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/Victory%20Furlong.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/Victory%20Furlong.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/WaiWai Drive.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/WaiWai Drive.mra": {
    "hash": "d34670ece65ce4fe266f4d71a54384de",
    "size": 2090,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/WaiWai%20Drive.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/WaiWai%20Drive.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_Animal Basket/Animal Basket (19 Jan 2005).mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/_alternatives/_Animal Basket/Animal Basket (19 Jan 2005).mra": {
    "hash": "35cc0f43d03fb160e87857b670137005",
    "size": 1435,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/_alternatives/_Animal%20Basket/Animal%20Basket%20%2819%20Jan%202005%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/_alternatives/_Animal%20Basket/Animal%20Basket%20%2819%20Jan%202005%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_NeoGeo Battle Coliseum/NeoGeo Battle Coliseum (Japan).mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/_alternatives/_NeoGeo Battle Coliseum/NeoGeo Battle Coliseum (Japan).mra": {
    "hash": "5abe362cfbe4da125390b0dd364167d3",
    "size": 4774,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/_alternatives/_NeoGeo%20Battle%20Coliseum/NeoGeo%20Battle%20Coliseum%20%28Japan%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/_alternatives/_NeoGeo%20Battle%20Coliseum/NeoGeo%20Battle%20Coliseum%20%28Japan%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_Sega Bass Fishing Challenge Version A/Sega Bass Fishing Challenge.mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/_alternatives/_Sega Bass Fishing Challenge Version A/Sega Bass Fishing Challenge.mra": {
    "hash": "015bd5c50dcc3e4a0c2ffa1058a5186b",
    "size": 3108,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/_alternatives/_Sega%20Bass%20Fishing%20Challenge%20Version%20A/Sega%20Bass%20Fishing%20Challenge.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/_alternatives/_Sega%20Bass%20Fishing%20Challenge%20Version%20A/Sega%20Bass%20Fishing%20Challenge.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_The King of Fighters NeoWave/The King of Fighters NeoWave (Japan).mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/_alternatives/_The King of Fighters NeoWave/The King of Fighters NeoWave (Japan).mra": {
    "hash": "fd2fe1d71bf2da962b15fcbb1754bae1",
    "size": 3438,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/_alternatives/_The%20King%20of%20Fighters%20NeoWave/The%20King%20of%20Fighters%20NeoWave%20%28Japan%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/_alternatives/_The%20King%20of%20Fighters%20NeoWave/The%20King%20of%20Fighters%20NeoWave%20%28Japan%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_The Rumble Fish 2/The Rumble Fish 2 (prototype).mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/_alternatives/_The Rumble Fish 2/The Rumble Fish 2 (prototype).mra": {
    "hash": "3103f06ea5c296d5028a3268b77bb906",
    "size": 11169,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/_alternatives/_The%20Rumble%20Fish%202/The%20Rumble%20Fish%202%20%28prototype%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/_alternatives/_The%20Rumble%20Fish%202/The%20Rumble%20Fish%202%20%28prototype%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_The Rumble Fish/The Rumble Fish (prototype).mra": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/_alternatives/_The Rumble Fish/The Rumble Fish (prototype).mra": {
    "hash": "8e2189135cc5bac9f0b20d5de1da2ec0",
    "size": 11161,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/mra/_DV1/_alternatives/_The%20Rumble%20Fish/The%20Rumble%20Fish%20%28prototype%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_DV1/_alternatives/_The%20Rumble%20Fish/The%20Rumble%20Fish%20%28prototype%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Animal Basket.mra": {
+   "hash": "85216e05df31f50c2172fd2666efe363",
+   "size": 3008,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Animal%20Basket.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Block Pong-Pong.mra": {
+   "hash": "63e24569fac2ace4f7c727543aa0d890",
+   "size": 2121,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Block%20Pong-Pong.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Demolish Fist.mra": {
+   "hash": "b7f080a311626f49c7e50049501516b4",
+   "size": 12400,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Demolish%20Fist.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Dirty Pigskin Football.mra": {
+   "hash": "1d3693f1184b238f1c4768c776ab391a",
+   "size": 4204,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Dirty%20Pigskin%20Football.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Dolphin Blue.mra": {
+   "hash": "dfca889a62515d81c9c1d0f17c538731",
+   "size": 12238,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Dolphin%20Blue.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Extreme Hunting 2.mra": {
+   "hash": "32869c51535cdc321b6d44d38bcbdf36",
+   "size": 2062,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Extreme%20Hunting%202.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Extreme Hunting.mra": {
+   "hash": "009cef9741ddd0a5f7cc4b7b06b467d9",
+   "size": 6117,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Extreme%20Hunting.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Faster Than Speed.mra": {
+   "hash": "ae709cb33d6a8dc3170a3a3fb15b8ab3",
+   "size": 11782,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Faster%20Than%20Speed.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Fist Of The North Star.mra": {
+   "hash": "782df8237c550b13168a6148d6ad3a15",
+   "size": 7757,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Fist%20Of%20The%20North%20Star.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Guilty Gear Isuka.mra": {
+   "hash": "3be801dfa09bda64614614ca8495570f",
+   "size": 2731,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Guilty%20Gear%20Isuka.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Guilty Gear X ver. 1.5.mra": {
+   "hash": "73b91e46642b3089d90e71cf69419912",
+   "size": 2816,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Guilty%20Gear%20X%20ver.%201.5.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Knights of Valour - The Seven Spirits.mra": {
+   "hash": "31d1dd27ac7dc3a7927ddc12fffb6bd4",
+   "size": 18753,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Knights%20of%20Valour%20-%20The%20Seven%20Spirits.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Maximum Speed.mra": {
+   "hash": "94a1b16975e47d48f45458f059d9d131",
+   "size": 11738,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Maximum%20Speed.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Metal Slug 6.mra": {
+   "hash": "3b0eaadcfe43554347a18457b8857f41",
+   "size": 3398,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Metal%20Slug%206.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/NeoGeo Battle Coliseum.mra": {
+   "hash": "f0d4de4583421117ac89c26eb38a16a0",
+   "size": 4648,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/NeoGeo%20Battle%20Coliseum.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Ranger Mission.mra": {
+   "hash": "ef14e64cf7fc5ef3cac0414e8ad82650",
+   "size": 10855,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Ranger%20Mission.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Salaryman Kintaro.mra": {
+   "hash": "78cfdd63e8b83e0924ef9556678e554e",
+   "size": 3439,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Salaryman%20Kintaro.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Samurai Shodown VI.mra": {
+   "hash": "4ae1c4795299ec6709d2528add503875",
+   "size": 4678,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Samurai%20Shodown%20VI.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Sega Bass Fishing Challenge Version A.mra": {
+   "hash": "f4d37e11cdbe1f57cebc6bb631b19aff",
+   "size": 4869,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Sega%20Bass%20Fishing%20Challenge%20Version%20A.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Sega Clay Challenge.mra": {
+   "hash": "8f90594d295bfc83d4637cbb0030a063",
+   "size": 1964,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Sega%20Clay%20Challenge.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Sports Shooting USA.mra": {
+   "hash": "1a5f6ea5a34b8c3c9cca026132a920cf",
+   "size": 12128,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Sports%20Shooting%20USA.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Sushi Bar.mra": {
+   "hash": "8f9e77e6c01426a7b2a1758da1d489c7",
+   "size": 4828,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Sushi%20Bar.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/The King of Fighters NeoWave.mra": {
+   "hash": "24fff11d1c158d4ee8687251a729a5ab",
+   "size": 3632,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/The%20King%20of%20Fighters%20NeoWave.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/The King of Fighters XI.mra": {
+   "hash": "eb976450b3964cb94f5e9fa9b187ef2f",
+   "size": 4664,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/The%20King%20of%20Fighters%20XI.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/The Rumble Fish 2.mra": {
+   "hash": "b1ebf428ad68bcc241c3bacf464fbbcf",
+   "size": 11941,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/The%20Rumble%20Fish%202.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/The Rumble Fish.mra": {
+   "hash": "a5516b1f9e4b00075ed28e1d40c46dc1",
+   "size": 10977,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/The%20Rumble%20Fish.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/Victory Furlong.mra": {
+   "hash": "eab93977372fd8d9c7db25a55b0a4666",
+   "size": 3803,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/Victory%20Furlong.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/WaiWai Drive.mra": {
+   "hash": "05ebfbde9eec8f0dc2f90f9c3bf91b2b",
+   "size": 2091,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/WaiWai%20Drive.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/_alternatives/_Animal Basket/Animal Basket (19 Jan 2005).mra": {
+   "hash": "26274bcb788f7bb2a4c0609660da4ce9",
+   "size": 1436,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/_alternatives/_Animal%20Basket/Animal%20Basket%20%2819%20Jan%202005%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/_alternatives/_NeoGeo Battle Coliseum/NeoGeo Battle Coliseum (Japan).mra": {
+   "hash": "a701b9eca2faa1893fa52906de30d6e0",
+   "size": 4775,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/_alternatives/_NeoGeo%20Battle%20Coliseum/NeoGeo%20Battle%20Coliseum%20%28Japan%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/_alternatives/_Sega Bass Fishing Challenge Version A/Sega Bass Fishing Challenge.mra": {
+   "hash": "76f22edb9efbe20b9450727b2502269b",
+   "size": 3109,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/_alternatives/_Sega%20Bass%20Fishing%20Challenge%20Version%20A/Sega%20Bass%20Fishing%20Challenge.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/_alternatives/_The King of Fighters NeoWave/The King of Fighters NeoWave (Japan).mra": {
+   "hash": "952bdcc76321ed46fd84f2d7b03243e9",
+   "size": 3439,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/_alternatives/_The%20King%20of%20Fighters%20NeoWave/The%20King%20of%20Fighters%20NeoWave%20%28Japan%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/_alternatives/_The Rumble Fish 2/The Rumble Fish 2 (prototype).mra": {
+   "hash": "9cd203f82e58c92f06692133bbc9b4af",
+   "size": 11170,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/_alternatives/_The%20Rumble%20Fish%202/The%20Rumble%20Fish%202%20%28prototype%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/_alternatives/_The Rumble Fish/The Rumble Fish (prototype).mra": {
+   "hash": "f6e993b636f1bcacef6bae90abdddb6e",
+   "size": 11162,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/mra/_HDMI/_alternatives/_The%20Rumble%20Fish/The%20Rumble%20Fish%20%28prototype%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -1876,244 +2182,487 @@
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Cannon Spike - Gun Spike.mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Cannon Spike - Gun Spike.mra": {
    "hash": "c7ad67fb6e38e8d99cd1321feb7f65b9",
    "size": 5129,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Cannon%20Spike%20-%20Gun%20Spike.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Cannon%20Spike%20-%20Gun%20Spike.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Capcom Vs. SNK - Millennium Fight 2000 (Rev C).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Capcom Vs. SNK - Millennium Fight 2000 (Rev C).mra": {
    "hash": "95334d8524bdd62ee0205ac04a656f1c",
    "size": 5529,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Cosmic Smash (Rev A).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Cosmic Smash (Rev A).mra": {
    "hash": "a2271f5de6a748057d01b5a677463879",
    "size": 4849,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Cosmic%20Smash%20%28Rev%20A%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Cosmic%20Smash%20%28Rev%20A%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Dead or Alive 2 Millennium.mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Dead or Alive 2 Millennium.mra": {
    "hash": "7486f35ee883a405a881f246962458db",
    "size": 5354,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Dead%20or%20Alive%202%20Millennium.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Dead%20or%20Alive%202%20Millennium.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Giant Gram - All Japan Pro Wrestling 2 (Japan).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Giant Gram - All Japan Pro Wrestling 2 (Japan).mra": {
    "hash": "6fee421809d934d609f31a167cfcca7c",
    "size": 6583,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Giant%20Gram%20-%20All%20Japan%20Pro%20Wrestling%202%20%28Japan%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Giant%20Gram%20-%20All%20Japan%20Pro%20Wrestling%202%20%28Japan%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Giga Wing 2.mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Giga Wing 2.mra": {
    "hash": "bf57c9a041e8b407612e212cfdcf0977",
    "size": 4743,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Giga%20Wing%202.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Giga%20Wing%202.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Guilty Gear X.mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Guilty Gear X.mra": {
    "hash": "d272461c04be233ae5d81fa89e43ba5e",
    "size": 5206,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Guilty%20Gear%20X.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Guilty%20Gear%20X.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Heavy Metal - Geomatrix (Rev B).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Heavy Metal - Geomatrix (Rev B).mra": {
    "hash": "9ce8cef587b7dbde2560feea3503be29",
    "size": 5009,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Heavy%20Metal%20-%20Geomatrix%20%28Rev%20B%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Heavy%20Metal%20-%20Geomatrix%20%28Rev%20B%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Kasei Channel Mars TV (Japan).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Kasei Channel Mars TV (Japan).mra": {
    "hash": "cfdff755bb83cab1ef3f9128873739ed",
    "size": 5321,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Kasei%20Channel%20Mars%20TV%20%28Japan%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Kasei%20Channel%20Mars%20TV%20%28Japan%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Marvel Vs. Capcom 2 - New Age of Heroes (USA, Rev A).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Marvel Vs. Capcom 2 - New Age of Heroes (USA, Rev A).mra": {
    "hash": "16ce299cd98d47cb4c796f89302d1b01",
    "size": 4994,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Marvel%20Vs.%20Capcom%202%20-%20New%20Age%20of%20Heroes%20%28USA%2C%20Rev%20A%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Marvel%20Vs.%20Capcom%202%20-%20New%20Age%20of%20Heroes%20%28USA%2C%20Rev%20A%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Mobile Suit Gundam - Federation Vs. Zeon.mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Mobile Suit Gundam - Federation Vs. Zeon.mra": {
    "hash": "ab4e1951bba2e0e982c0af3649c0d125",
    "size": 6407,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Mobile%20Suit%20Gundam%20-%20Federation%20Vs.%20Zeon.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Mobile%20Suit%20Gundam%20-%20Federation%20Vs.%20Zeon.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Power Stone 2.mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Power Stone 2.mra": {
    "hash": "4350990ffbad24cf9bc7ff06efb57baa",
    "size": 6098,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Power%20Stone%202.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Power%20Stone%202.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Power Stone.mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Power Stone.mra": {
    "hash": "176c622303ded9b4b06bfafee2f063bf",
    "size": 4891,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Power%20Stone.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Power%20Stone.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Project Justice - Moero! Justice Gakuen (Rev B).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Project Justice - Moero! Justice Gakuen (Rev B).mra": {
    "hash": "ef86d3389b9f2cc9f10bfa2e4e49c257",
    "size": 5290,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Project%20Justice%20-%20Moero%21%20Justice%20Gakuen%20%28Rev%20B%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Project%20Justice%20-%20Moero%21%20Justice%20Gakuen%20%28Rev%20B%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Puyo Puyo Da! (Japan).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Puyo Puyo Da! (Japan).mra": {
    "hash": "6adfb0d60e7c370c831b3221b86c68eb",
    "size": 12707,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Puyo%20Puyo%20Da%21%20%28Japan%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Puyo%20Puyo%20Da%21%20%28Japan%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Shin Nihon Pro Wrestling Toukon Retsuden 4 Arcade Edition (Japan, TRF1 Ver.A).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Shin Nihon Pro Wrestling Toukon Retsuden 4 Arcade Edition (Japan, TRF1 Ver.A).mra": {
    "hash": "fbf711b1584f109d3721947c31b82d66",
    "size": 4864,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Shin%20Nihon%20Pro%20Wrestling%20Toukon%20Retsuden%204%20Arcade%20Edition%20%28Japan%2C%20TRF1%20Ver.A%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Shin%20Nihon%20Pro%20Wrestling%20Toukon%20Retsuden%204%20Arcade%20Edition%20%28Japan%2C%20TRF1%20Ver.A%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Slashout.mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Slashout.mra": {
    "hash": "8e04f56873544da840b71c803e3b3607",
    "size": 5443,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Slashout.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Slashout.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Spawn - In the Demon's Hand (Rev B).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Spawn - In the Demon's Hand (Rev B).mra": {
    "hash": "a9e88752aeb1a9e3df44e36cc2704736",
    "size": 4971,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Spawn%20-%20In%20the%20Demon%27s%20Hand%20%28Rev%20B%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Spawn%20-%20In%20the%20Demon%27s%20Hand%20%28Rev%20B%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Toy Fighter.mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Toy Fighter.mra": {
    "hash": "e8f595e80f1f0fabf40240c0b1f12d88",
    "size": 6633,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Toy%20Fighter.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Toy%20Fighter.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Virtua NBA (USA).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Virtua NBA (USA).mra": {
    "hash": "6a77dc782eea9dabdfbb49d7885d3a28",
    "size": 6895,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Virtua%20NBA%20%28USA%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Virtua%20NBA%20%28USA%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Virtua Striker 2 Ver. 2000 (Rev C).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Virtua Striker 2 Ver. 2000 (Rev C).mra": {
    "hash": "0a461a620867e73bc058a1698249ca26",
    "size": 7277,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Virtua%20Striker%202%20Ver.%202000%20%28Rev%20C%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Virtua%20Striker%202%20Ver.%202000%20%28Rev%20C%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Virtua Tennis - Power Smash.mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Virtua Tennis - Power Smash.mra": {
    "hash": "cc98144ec861812694fb062b4e2d7889",
    "size": 6182,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Virtua%20Tennis%20-%20Power%20Smash.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Virtua%20Tennis%20-%20Power%20Smash.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/WWF Royal Rumble.mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/WWF Royal Rumble.mra": {
    "hash": "960737a749f2c244c4b5ef3fa62fee85",
    "size": 12068,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/WWF%20Royal%20Rumble.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/WWF%20Royal%20Rumble.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/Zero Gunner 2.mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/Zero Gunner 2.mra": {
    "hash": "7fbedd7dc7a18817e5bbc54fa18d3795",
    "size": 5898,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/Zero%20Gunner%202.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/Zero%20Gunner%202.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)/Capcom Vs. SNK - Millennium Fight 2000 (Rev A).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)/Capcom Vs. SNK - Millennium Fight 2000 (Rev A).mra": {
    "hash": "50cec1d2788e9fed17b095d422c9866f",
    "size": 5603,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/_alternatives/_Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20A%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/_alternatives/_Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20A%29.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)/Capcom Vs. SNK - Millennium Fight 2000.mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)/Capcom Vs. SNK - Millennium Fight 2000.mra": {
    "hash": "bdbd7ac21df2544d4618d131c3861c14",
    "size": 5594,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/_alternatives/_Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/_alternatives/_Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000.mra",
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/_preliminary/Nittere Shiki! Mirai Yosou Studio - NTV Future Forecast Studio (Japan, Rev A).mra": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/_preliminary/Nittere Shiki! Mirai Yosou Studio - NTV Future Forecast Studio (Japan, Rev A).mra": {
    "hash": "269fbd2b8f826cd1a77bfd818785d277",
    "size": 6282,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/mra/_DV1/_preliminary/Nittere%20Shiki%21%20Mirai%20Yosou%20Studio%20-%20NTV%20Future%20Forecast%20Studio%20%28Japan%2C%20Rev%20A%29.mra",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_DV1/_preliminary/Nittere%20Shiki%21%20Mirai%20Yosou%20Studio%20-%20NTV%20Future%20Forecast%20Studio%20%28Japan%2C%20Rev%20A%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Cannon Spike - Gun Spike.mra": {
+   "hash": "86e1a1d5338c326162b2bb619f0ad88a",
+   "size": 5130,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Cannon%20Spike%20-%20Gun%20Spike.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Capcom Vs. SNK - Millennium Fight 2000 (Rev C).mra": {
+   "hash": "883e3823e29a4351133fa4b75d3fbf57",
+   "size": 5530,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Cosmic Smash (Rev A).mra": {
+   "hash": "bfb831b9d78a7b94b09e93f4e2c15ade",
+   "size": 4850,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Cosmic%20Smash%20%28Rev%20A%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Dead or Alive 2 Millennium.mra": {
+   "hash": "1278882b1753724aeeceacee0a19b73d",
+   "size": 5355,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Dead%20or%20Alive%202%20Millennium.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Giant Gram - All Japan Pro Wrestling 2 (Japan).mra": {
+   "hash": "d96a667f7cadaca34743cfcfe494a295",
+   "size": 6584,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Giant%20Gram%20-%20All%20Japan%20Pro%20Wrestling%202%20%28Japan%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Giga Wing 2.mra": {
+   "hash": "bc41f5768994b119f8c3fe4c1d455856",
+   "size": 4744,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Giga%20Wing%202.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Guilty Gear X.mra": {
+   "hash": "55f13d3f55561ddc82116634ad9a232e",
+   "size": 5207,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Guilty%20Gear%20X.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Heavy Metal - Geomatrix (Rev B).mra": {
+   "hash": "367d902c0508e913c42a703cfa375e16",
+   "size": 5010,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Heavy%20Metal%20-%20Geomatrix%20%28Rev%20B%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Kasei Channel Mars TV (Japan).mra": {
+   "hash": "8325f60774db8e038095a298f9ef454e",
+   "size": 5322,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Kasei%20Channel%20Mars%20TV%20%28Japan%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Marvel Vs. Capcom 2 - New Age of Heroes (USA, Rev A).mra": {
+   "hash": "6f1b7d0d48d73feaf1fbe158fbaeda00",
+   "size": 4995,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Marvel%20Vs.%20Capcom%202%20-%20New%20Age%20of%20Heroes%20%28USA%2C%20Rev%20A%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Mobile Suit Gundam - Federation Vs. Zeon.mra": {
+   "hash": "d7486dc5a214b2589a6ff84c7244cb70",
+   "size": 6408,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Mobile%20Suit%20Gundam%20-%20Federation%20Vs.%20Zeon.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Power Stone 2.mra": {
+   "hash": "b598be5f1e5122f3d4a6691337309c38",
+   "size": 6099,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Power%20Stone%202.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Power Stone.mra": {
+   "hash": "b2fec49b8b8e61517447ec99b61528c0",
+   "size": 4892,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Power%20Stone.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Project Justice - Moero! Justice Gakuen (Rev B).mra": {
+   "hash": "7a1c10bdb92e69950088d7cc37dc6bb0",
+   "size": 5291,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Project%20Justice%20-%20Moero%21%20Justice%20Gakuen%20%28Rev%20B%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Puyo Puyo Da! (Japan).mra": {
+   "hash": "6ffaee4ccc7c3ffb354793a76b5eed60",
+   "size": 12708,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Puyo%20Puyo%20Da%21%20%28Japan%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Shin Nihon Pro Wrestling Toukon Retsuden 4 Arcade Edition (Japan, TRF1 Ver.A).mra": {
+   "hash": "39fa1e0a73dc7fc72e9f9059efc66187",
+   "size": 4865,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Shin%20Nihon%20Pro%20Wrestling%20Toukon%20Retsuden%204%20Arcade%20Edition%20%28Japan%2C%20TRF1%20Ver.A%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Slashout.mra": {
+   "hash": "6df4dde3f6a707b62975e2d5fb7a8b49",
+   "size": 5444,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Slashout.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Spawn - In the Demon's Hand (Rev B).mra": {
+   "hash": "e5c1e950400cd2f54b43cf3ba5d2bb1c",
+   "size": 4972,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Spawn%20-%20In%20the%20Demon%27s%20Hand%20%28Rev%20B%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Toy Fighter.mra": {
+   "hash": "bbe3b5d2ad408e39af3f3fb252d53b53",
+   "size": 6634,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Toy%20Fighter.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Virtua NBA (USA).mra": {
+   "hash": "9ab730d0185ced4c96d06741d8a4aad4",
+   "size": 6896,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Virtua%20NBA%20%28USA%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Virtua Striker 2 Ver. 2000 (Rev C).mra": {
+   "hash": "d8b9f3a73e757c2e5faf3e1c738e8e91",
+   "size": 7278,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Virtua%20Striker%202%20Ver.%202000%20%28Rev%20C%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Virtua Tennis - Power Smash.mra": {
+   "hash": "31dea87ebd73862b650927d915b1bf6f",
+   "size": 6183,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Virtua%20Tennis%20-%20Power%20Smash.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/WWF Royal Rumble.mra": {
+   "hash": "0521ac766d6b3f1743526be1118b35da",
+   "size": 12069,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/WWF%20Royal%20Rumble.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/Zero Gunner 2.mra": {
+   "hash": "8da82c62d743d0b6119db94d33414ff0",
+   "size": 5899,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/Zero%20Gunner%202.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)/Capcom Vs. SNK - Millennium Fight 2000 (Rev A).mra": {
+   "hash": "f0a8b13dc25c50c22129f02003fb08f6",
+   "size": 5604,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/_alternatives/_Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20A%29.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)/Capcom Vs. SNK - Millennium Fight 2000.mra": {
+   "hash": "9f4dbbe2622f4b40a0b46f5355e5784b",
+   "size": 5595,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/_alternatives/_Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Rev%20C%29/Capcom%20Vs.%20SNK%20-%20Millennium%20Fight%202000.mra",
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/_preliminary/Nittere Shiki! Mirai Yosou Studio - NTV Future Forecast Studio (Japan, Rev A).mra": {
+   "hash": "a61dbe6d0d5f5c59ee60fd25dfca2fbb",
+   "size": 6283,
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/mra/_HDMI/_preliminary/Nittere%20Shiki%21%20Mirai%20Yosou%20Studio%20-%20NTV%20Future%20Forecast%20Studio%20%28Japan%2C%20Rev%20A%29.mra",
    "tags": [
     "arcade",
     "decoryah"
@@ -2941,7 +3490,7 @@
   "_Arcade/cores/AtomiswaveDV1_20261229.rbf": {
    "hash": "f12a6c73f3576d83b0128bda46137b89",
    "size": 4471452,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/releases/AtomiswaveDV1_20261229.rbf",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/releases/AtomiswaveDV1_20261229.rbf",
    "tags": [
     "arcade",
     "decoryah"
@@ -2950,7 +3499,7 @@
   "_Arcade/cores/AtomiswaveHDMI_20261229.rbf": {
    "hash": "e064bae45ce9c913dd340b29eaf10801",
    "size": 4606500,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/9f85fb038bfd3a707f11132ac2b83646e114e3c2/releases/AtomiswaveHDMI_20261229.rbf",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Atomiswave_MiSTer/aa8647a98307a26f331fa08e5ac077766f252f6d/releases/AtomiswaveHDMI_20261229.rbf",
    "tags": [
     "arcade",
     "decoryah"
@@ -2995,7 +3544,7 @@
   "_Arcade/cores/NaomiDV1_20261229.rbf": {
    "hash": "50f06727101e48b1b9f73d58e0defe91",
    "size": 4533376,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/releases/NaomiDV1_20261229.rbf",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/releases/NaomiDV1_20261229.rbf",
    "tags": [
     "arcade",
     "decoryah"
@@ -3004,7 +3553,7 @@
   "_Arcade/cores/NaomiHDMI_20261229.rbf": {
    "hash": "406be67569acc83e25d342ad1339e753",
    "size": 4633204,
-   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/0810391b0b7f863c40198bbc5bf69a8b272d0fae/releases/NaomiHDMI_20261229.rbf",
+   "url": "https://raw.githubusercontent.com/decoryah/Arcade-Naomi_MiSTer/4a1331f605df39abe1f77e543c49eac99bbad876/releases/NaomiHDMI_20261229.rbf",
    "tags": [
     "arcade",
     "decoryah"
@@ -4640,43 +5189,97 @@
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/_alternatives": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1": {
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_Animal Basket": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/_alternatives": {
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_NeoGeo Battle Coliseum": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/_alternatives/_Animal Basket": {
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_Sega Bass Fishing Challenge Version A": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/_alternatives/_NeoGeo Battle Coliseum": {
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_The King of Fighters NeoWave": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/_alternatives/_Sega Bass Fishing Challenge Version A": {
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_The Rumble Fish": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/_alternatives/_The King of Fighters NeoWave": {
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Atomiswave/_alternatives/_The Rumble Fish 2": {
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/_alternatives/_The Rumble Fish": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_DV1/_alternatives/_The Rumble Fish 2": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/_alternatives": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/_alternatives/_Animal Basket": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/_alternatives/_NeoGeo Battle Coliseum": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/_alternatives/_Sega Bass Fishing Challenge Version A": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/_alternatives/_The King of Fighters NeoWave": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/_alternatives/_The Rumble Fish": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Atomiswave/_HDMI/_alternatives/_The Rumble Fish 2": {
    "tags": [
     "arcade",
     "decoryah"
@@ -5012,19 +5615,49 @@
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/_alternatives": {
+  "_Arcade/_Decoryah/_Naomi/_DV1": {
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/_alternatives": {
    "tags": [
     "arcade",
     "decoryah"
    ]
   },
-  "_Arcade/_Decoryah/_Naomi/_preliminary": {
+  "_Arcade/_Decoryah/_Naomi/_DV1/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_DV1/_preliminary": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/_alternatives": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/_alternatives/_Capcom Vs. SNK - Millennium Fight 2000 (Rev C)": {
+   "tags": [
+    "arcade",
+    "decoryah"
+   ]
+  },
+  "_Arcade/_Decoryah/_Naomi/_HDMI/_preliminary": {
    "tags": [
     "arcade",
     "decoryah"
