@@ -2,7 +2,7 @@
   "owner": "decoryah",
   "collection": "_Decoryah",
   "include_forks": false,
-  "exclude": [],
+  "exclude": ["Dreamcast_MiSTer"],
   "include": [],
   "strip_prefix": ["Arcade-"],
   "folder_names": {},
